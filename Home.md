@@ -1,5 +1,11 @@
 # eurotrash_mkII 
 
+### teensy 3.1 / pcm5102a eurorack stereo wav player 
+
+2x audio outputs: 16 bit / 44.1kHz / 10VPP
+4x CV inputs: 12 bit (+/- 5V)
+2x digital inputs: (high: ~ 3-12V) 
+
 ### build docs :
 
 [-- hardware basics](https://github.com/mxmxmx/eurotrash_mkII/wiki/basics)
