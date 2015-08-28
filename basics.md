@@ -14,7 +14,7 @@
 ![](https://farm6.staticflickr.com/5663/20676043082_d84cd93ed4_b.jpg)
 
 
-- screenshot of latency (SPI flash, 1ms grid) (note the firmware fades in the files (const uint16_t FADE_IN  = 1), which can be disabled)
+- screenshot of latency (SPI flash, 1ms grid) (note the firmware fades in the files: `const uint16_t FADE_IN  = 1;`, which can be disabled)
 
 ------------------------------------------------------------
 
