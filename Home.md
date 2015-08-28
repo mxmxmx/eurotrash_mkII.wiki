@@ -5,6 +5,8 @@
 - 2x audio outputs: 16 bit / 44.1kHz / 10VPP
 - 4x CV inputs: 12 bit (+/- 5V)
 - 2x digital inputs: (high: ~ 3-12V) 
+- microSD
+- external SPI flash (16MB)
 
 ### build docs :
 
