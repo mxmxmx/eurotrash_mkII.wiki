@@ -10,7 +10,7 @@
 
     - digital inputs/ext interrupts:    pins 5, 8
 
-    - CV inputs: 		        pins A2, A3 (ADC0/ADC1)*; and A6, A1 (ADC0) (†)
+    - CV inputs: 		        pins A2, A3 (ADC0/ADC1) (†); and A6, A1 (ADC0) 
 
     - encoder:		                pins 1, 2 (switch: 0)	
 	
@@ -18,5 +18,5 @@
 
 - unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. non-blocking i2c / DMA stuff doesn't seem to improve things, at least not with u8glib (and my modest skills).
  
-(†) eventually, either A2 and/or A3 (ADC1) might be used, alternatively, as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however; nor does it work in stereo (yet). 
+(†) eventually, in terms of the pjrc audio API, either A2 and/or A3 (ADC1) might alternatively be used as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however; nor does it work in stereo (yet). 
  
