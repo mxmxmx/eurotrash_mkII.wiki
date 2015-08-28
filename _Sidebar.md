@@ -1,1 +1,3 @@
+[basics]()
+[build it]()
 [firmware]()
