@@ -8,6 +8,10 @@
 
 - the board features both microSD and a/the 16MB SPI flash (soic), both of which are supported by the firmware. streaming from flash is lower latency (~ 4ms total), but then there's only 16MB available. streaming from SD is approx. double that figure, worst case. (latency depends on a number of factors, the audio block size (128 samples, 44.1k), addressing etc., the SD streaming objects have been modified to minimize latency; it's probably good enough for many purposes).
 
+- screenshot of latency (SPI flash) -- (note there's 1ms fade in, which can be disabled)
+
+![](https://farm6.staticflickr.com/5663/20676043082_d84cd93ed4_b.jpg)
+
 - The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic ([more here](https://github.com/mxmxmx/eurotrash_mkII/wiki/hardware)). 
 
 - over and above the "audio adapter", the board provides some basic i/o. pin usage is as follows:
