@@ -5,3 +5,7 @@
 [build it](https://github.com/mxmxmx/eurotrash_mkII/wiki/build)
 
 [firmware](https://github.com/mxmxmx/eurotrash_mkII/wiki/firmware)
+
+[wav files + SPI flash](https://github.com/mxmxmx/eurotrash_mkII/wiki/files)
+
+[hacking](https://github.com/mxmxmx/eurotrash_mkII/wiki/hacking)
