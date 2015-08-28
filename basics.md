@@ -4,15 +4,17 @@
 
 - As far as usage of the API is concerned, **the only differences pertain to the (somewhat better) codec being used: **PCM5102a** not SGTL5000 (or WM8731). the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 par (as does the example/default firmware); otherwise, pin usage is identical.
 
-- The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic (more info below). pin usage is as follows:
+- The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic (more info below). 
 
-- digital inputs/ext interrupts:    pins 5, 8
+- pin usage is as follows:
 
-- CV inputs: 			    pins A2, A3 (ADC0/ADC1)*; and A6, A1 (ADC0) (†)
+    - digital inputs/ext interrupts:    pins 5, 8
 
-- encoder:		            pins 1, 2 (switch: 0)	
+    - CV inputs: 		        pins A2, A3 (ADC0/ADC1)*; and A6, A1 (ADC0) (†)
+
+    - encoder:		                pins 1, 2 (switch: 0)	
 	
-- tact switches: 		    pins 21, 13
+    - tact switches: 		        pins 21, 13
 
 - (†) either A2 or A3 might be used, alternatively, as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however. 
  
