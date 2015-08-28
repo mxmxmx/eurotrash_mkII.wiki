@@ -16,5 +16,5 @@
 	
     - tact switches: 		        pins 21, 13
 
-- (†) either A2 or A3 might be used, alternatively, as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however. 
+- (†) eventually, either A2 and/or A3 (ADC1) might be used, alternatively, as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), nor in stereo, however. 
  
