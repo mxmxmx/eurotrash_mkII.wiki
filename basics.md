@@ -1,4 +1,4 @@
-# hardware basics
+# basics
 
 - eurotrash mk2 is (still) a fairly simple incarnation of the pjrc ‘audio adapter’ (https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). it's fairly identical to eurotrash mk1 in functionality and hardware, but simpler+cheaper to build, which was the main reason for redoing it.
 
