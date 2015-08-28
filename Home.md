@@ -7,6 +7,7 @@
 - 2x digital inputs: (high: ~ 3-12V) 
 - microSD
 - external SPI flash (16MB)
+- 128x64 OLED
 
 ### build docs :
 
