@@ -1,5 +1,5 @@
 [basics](https://github.com/mxmxmx/eurotrash_mkII/wiki/basics)
 
-[build it]()
+[build it](https://github.com/mxmxmx/eurotrash_mkII/wiki/build)
 
-[firmware]()
+[firmware](https://github.com/mxmxmx/eurotrash_mkII/wiki/firmware)
