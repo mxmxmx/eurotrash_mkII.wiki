@@ -1,8 +1,10 @@
 # hardware basics
 
-- eurotrash mk2 is (still) a fairly simple incarnation of the pjrc ‘audio adapter’ (https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). 
+- eurotrash mk2 is (still) a fairly simple incarnation of the pjrc ‘audio adapter’ (https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). it's fairly identical to eurotrash mk1 in functionality and hardware, but simpler+cheaper to build, which was the main reason for redoing it.
 
-- As far as usage of the API is concerned, **the only differences pertain to the (somewhat better) codec being used: PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
+- unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, as noted, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive user code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. non-blocking i2c / DMA stuff doesn't seem to improve things, at least not with u8glib (and my modest skills).
+ 
+- As far as usage of the pjrc audio API is concerned, **the only differences pertain to the (somewhat better) codec being used: PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
 - The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic (more info below). 
 
@@ -15,8 +17,6 @@
     - encoder:		                pins 1, 2 (switch: 0)	
 	
     - tact switches: 		        pins 21, 13
-
-- unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. non-blocking i2c / DMA stuff doesn't seem to improve things, at least not with u8glib (and my modest skills).
  
 (†) eventually, in terms of the pjrc audio API, either A2 and/or A3 (ADC1) might alternatively be used as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however; nor does it work in stereo (yet). 
  
