@@ -6,7 +6,7 @@
  
 - As far as usage of the pjrc audio API is concerned, **the only differences pertain to the (somewhat better) codec being used: PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
-- The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic (more info below). 
+- The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic ([more here](https://github.com/mxmxmx/eurotrash_mkII/wiki/hardware)). 
 
 - over and above the "audio adapter", the board provides some basic i/o. pin usage is as follows:
 
