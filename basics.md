@@ -6,7 +6,7 @@
 
 - The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic (more info below). 
 
-- pin usage is as follows:
+- over and above the "audio adapter", the board provides some basic i/o. pin usage here is as follows:
 
     - digital inputs/ext interrupts:    pins 5, 8
 
