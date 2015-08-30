@@ -11,7 +11,7 @@
 
 - 2) we'll also need a bunch of other libraries: **u8glib**, **RotaryPlus**, and **i2c_t3**
 
-- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. so we need to change a few things:
+- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change a few things**:
 
      - From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or check out with git). go to the ~./soft/libraries folder. there's several folders in there, 'Audio' and a few others (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)).
 
