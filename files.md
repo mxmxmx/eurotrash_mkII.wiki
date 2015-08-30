@@ -1,1 +1,37 @@
 # wav files, using SPI flash, etc
+
+## wav / SD
+
+- use a **class 10 card**. sandisk ultra works fine, for instance. (not all class 10 cards are made equal)
+
+- format can be either Fat16 or Fat32. 
+
+- put some .wav files into its top level directory. the file limit is 128 files (can be changed in the firmware), everything else will be ignored.
+
+- presently, the file requirements/restrictions are: **16 bit, 44.1KHz stereo or mono**; if stereo, the left channel will be panned hard left; the right channel hard right. ie: use of mono files is preferred. file **names should comply to the 8.3 standard**, meaning they shouldn’t have names containing more than 8 characters (excluding the '.wav' extension). typically, you'd also want to normalize your files. 
+
+- put the SD card into the socket. Power up the board. when powering up, eurotrash searches through the SD root directory for valid .wav files. if everything went ok, you should see the first file name appear on the display (in the order they were put onto the SD card).  
+
+## SPI flash
+
+- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV.
+
+- to use it, we use two additional libraries: SerialFlash and 
+play_serial_raw. the firmware tries to use the flash by default; it if can't detect one, the second bank will be disabled.
+
+- **getting files onto the spi flash presently works like so** (remember it's only 16MB):  
+
+      - if you haven't used the flash before, best erase it first. atm, you can do that by using EraseEverything.ino, which comes with SerialFlash: open the arduino IDE, go to examples>SerialFlash>EraseEverything.
+
+      - compile and upload to the board; open the serial monitor. you should see a few messages coming up telling you the flash is being erased. once done (that'll take a while), upload the eurotrash_flash firmware again.
+
+-  now prepare some files. these should be 16 bit 44.1kHz mono **with no header**, filenames should be 8.3 (ie max 8 characters + the filetype) and end in .RAW. easiest to use say audacity and export to RAW. (file > export > format: other uncompressed files. options: RAW (header-less), Encoding: Signed 16 bit PCM).
+
+- copy those RAW files onto the SD card next to the .wav files (ie into the top/root directory). slip the SD card back into the module.
+
+- final step: hold the top tact button down when powering up the module. if all went well, the display should tell you `Flash ok`, followed by `Files ok`; it'll then start `Flashing`, with the file names displayed as it goes through the files; this will take a little while; once done it should report `A-ok` and return to the regular file select mode.
+
+- in actual use, the module starts up using the SD/wav bank by default; to enter the flash bank, simply long press the buttons (top: left channel; bottom : right channel). to return to SD, long-press again, etc.
+
+
+
