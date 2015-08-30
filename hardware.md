@@ -2,6 +2,33 @@
 
 ![](https://farm1.staticflickr.com/336/19015538081_241f9122d0_b.jpg)
 
-## First: a disclaimer: I drew the the pcb by hand (which is to say, in pcb view), so i don’t have a proper schematic. (Sorry, i know it’s helpful having one ). 
+## First: a disclaimer: I drew the the pcb by hand (which is to say, in pcb view), so i don’t have a proper schematic. (Sorry, i know it’s helpful having one). it's simple though. 
 
-**here’s the basics, anyway.**
+**and here’s the basics, anyway.**
+
+- as noted, pinout is identical with the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, owing to the different codec used (pcm5102a). (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz.
+
+- being a module, this thing also has the following :
+
+```
+- 4x CV in    < >   pins A1,A2,A3,A6
+- 2x clk in   < >   pins 5,8
+- 3x switches < >   pins 0,13,21
+- 1x encoders < >   pins 1,2
+
+- OLED SH1106 < >   pins 18,19  
+```
+
+---------------------------------------------------
+
+## details:
+
+- CV inputs: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running of the 3v3 rail:
+
+- audio out: a simple RC filter (as per PCM5102a datasheet), followed by an output amp (standard non-inverting) and a 1k series output resistor. I’ve tried with both TL072s and fancier audio op amps, i’d say the difference is mainly psychological, though i tend to go for the latter (and YMMV in any case). either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x gain (V_out = V_in * (1 + R_fb/R_gr)) will get you into 10VPP territory. as per BOM, R_fb = 33k, R_gr = 22k, which is plenty; the outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
+
+
+
+
+
+ 
