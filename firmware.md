@@ -3,6 +3,8 @@
 
 - the following steps assume you have cut the Vusb trace on the teensy board - **unless, that is, you have one of the first run black proto boards**.
 
+- you'll need: a micro usb cable.
+
 - to get the firmware onto teensy, you can either use the [teensy loader application](https://www.pjrc.com/teensy/loader.html) + precompiled hex file ([from here](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip)) (in ~/eurotrash_mkII/soft/) (*), or ....
 
 ------------------------
