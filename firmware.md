@@ -9,7 +9,7 @@
 
 - 1) If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as **teensyduino** 1.2x (http://www.pjrc.com/teensy/td_download.html). Make sure you install the latest version as well as the Audio library (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). in that case, download the zip (bottom right of the page), unzip it, and rename the folder: it should be called 'Audio' (rather than 'Audio-master'). next, move the folder into the/your arduino/libraries folder or use the library manager. (see [here](http://arduino.cc/en/Guide/Libraries) for further instructions)
 
-- 2) we'll also need a bunch of other libraries: **u8glib**, **RotaryPlus**, and **i2c_t3**;  move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder; and **u8glib**. (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)):
+- 2) we'll also need a bunch of other libraries: **u8glib**, **RotaryPlus**, and **i2c_t3** (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)); move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder; and **u8glib**. 
 
 - 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change a few things**:
 
