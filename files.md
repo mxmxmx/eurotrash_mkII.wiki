@@ -25,11 +25,11 @@ play_serial_raw. the firmware tries to use the flash by default; it if can't det
 
       - compile and upload to the board; open the serial monitor. you should see a few messages coming up telling you the flash is being erased. once done (that'll take a while), upload the eurotrash_flash firmware again.
 
--  now prepare some files. these should be 16 bit 44.1kHz mono **with no header**, filenames should be 8.3 (ie max 8 characters + the filetype) and end in .RAW. easiest to use say audacity and export to RAW. (file > export > format: other uncompressed files. options: RAW (header-less), Encoding: Signed 16 bit PCM).
+      -  now prepare some files. these should be 16 bit 44.1kHz mono **with no header**, filenames should be 8.3 (ie max 8 characters + the filetype) and end in .RAW. easiest to use say audacity and export to RAW. (file > export > format: other uncompressed files. options: RAW (header-less), Encoding: Signed 16 bit PCM).
 
-- copy those RAW files onto the SD card next to the .wav files (ie into the top/root directory). slip the SD card back into the module.
+      - copy those RAW files onto the SD card next to the .wav files (ie into the top/root directory). slip the SD card back into the module.
 
-- final step: hold the top tact button down when powering up the module. if all went well, the display should tell you `Flash ok`, followed by `Files ok`; it'll then start `Flashing`, with the file names displayed as it goes through the files; this will take a little while; once done it should report `A-ok` and return to the regular file select mode.
+      - final step: hold the top tact button down when powering up the module. if all went well, the display should tell you `Flash ok`, followed by `Files ok`; it'll then start `Flashing`, with the file names displayed as it goes through the files; this will take a little while; once done it should report `A-ok` and return to the regular file select mode.
 
 - in actual use, the module starts up using the SD/wav bank by default; to enter the flash bank, simply long press the buttons (top: left channel; bottom : right channel). to return to SD, long-press again, etc.
 
