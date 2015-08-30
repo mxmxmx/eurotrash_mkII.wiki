@@ -21,7 +21,7 @@
 
      - for the OLED, make sure to use a **LOW-PROFILE** socket, you'll have difficulties fitting it under a/the panel otherwise. you might have to snip off a few mm off the OLED pins, too; ie to make things fit.
 
-     - this is how things should look: 
+     - this is how things should look, when done: 
 
           ![](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
 
