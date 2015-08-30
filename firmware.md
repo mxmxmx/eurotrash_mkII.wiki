@@ -3,7 +3,7 @@
 
 - the following steps assume you have cut the Vusb trace on the teensy board - **unless, that is, you have one of the first run black proto boards**.
 
-- to get the firmware onto teensy, you can either use the teensy loader application + precompiled hex file ([from here](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip)) (in ~/eurotrash_mkII/soft/), or ....
+- to get the firmware onto teensy, you can either use the [teensy loader application](https://www.pjrc.com/teensy/loader.html) + precompiled hex file ([from here](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip)) (in ~/eurotrash_mkII/soft/) (†), or ....
 
 ------------------------
 
@@ -27,3 +27,7 @@
 - 4) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz optimized (overclocked)"" (in Tools>CPU Speed); or better yet "CPU Speed: "120Mhz optimized (overclocked)"; to do so, you have to first find and edit the file called boards.txt ; uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs)
 
 - 5) upload
+
+--------------------------
+
+(†) i haven't tried this myself lately; if the stand-alone app doesn't work, install the arduino IDE and teensyduino; this will also install a working loader application. simply open the IDE, choose `Board: Teensy 3.1`, and press compile, which will open the loader app. in the app, go to `File > open HEX File`. open eurotrash_mkII.cpp.hex and upload.
