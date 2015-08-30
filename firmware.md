@@ -15,16 +15,16 @@
 
      - From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash/archive/master.zip) and unzip it, say onto your desktop (or check out with git). go to the ~./soft/libraries folder. there's several folders in there, 'Audio' and a few others (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)).
 
-- 4) move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder.
+      - move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder.
 
-- 5) next, enter the ~./eurotrash_mkII/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move play_serial_raw.h and play_serial_raw.cpp into ~/Audio.
+      - next, enter the ~./eurotrash_mkII/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move play_serial_raw.h and play_serial_raw.cpp into ~/Audio.
 
-- 6)  close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
+       - close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
 
 ![](https://farm8.staticflickr.com/7323/16352278971_ac24c0255a_b.jpg)
 
 
-- 7) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz optimized (overclocked)"" (in Tools>CPU Speed); or better yet "CPU Speed: "120Mhz optimized (overclocked)"; to do so, you have to first find and edit the file called boards.txt ; uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs)
+- 4) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected “Teensy 3.1” in the Tools>Boards tab**. also select "CPU Speed: "96Mhz optimized (overclocked)"" (in Tools>CPU Speed); or better yet "CPU Speed: "120Mhz optimized (overclocked)"; to do so, you have to first find and edit the file called boards.txt ; uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs)
 
 
 
