@@ -3,7 +3,9 @@
 
 - the following steps assume you have cut the Vusb trace on the teensy board - **unless, that is, you have one of the first run black proto boards**.
 
-- to get the firmware onto teensy, you can either use the teensy loader application + precompiled hex file (from here), or compile it yourself:
+- to get the firmware onto teensy, you can either use the teensy loader application + precompiled hex file (from here), or ....
+
+- compile it yourself:
 
 - 1) If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as **teensyduino** 1.2x (http://www.pjrc.com/teensy/td_download.html). Make sure you install the latest version as well as the Audio library (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). in that case, download the zip (bottom right of the page), unzip it, and rename the folder: it should be called 'Audio' (rather than 'Audio-master'). next, move the folder into the/your arduino/libraries folder. (see [here](http://arduino.cc/en/Guide/Libraries) for further instructions)
 
