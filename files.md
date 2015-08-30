@@ -23,7 +23,7 @@ play_serial_raw. the firmware tries to use the flash by default; it if can't det
 
       - if you haven't used the flash before, best erase it first. atm, you can do that by using EraseEverything.ino, which comes with SerialFlash: open the arduino IDE, go to examples>SerialFlash>EraseEverything.
 
-      - compile and upload to the board; open the serial monitor. you should see a few messages coming up telling you the flash is being erased (if not, check your CS pin define, it should default to pin 6). once done (that'll take a while), upload the eurotrash_flash firmware again.
+      - compile and upload to the board; open the serial monitor. you should see a few messages coming up telling you the flash is being erased (if not, double-check your CS pin define, it should default to pin # 6). once done (that'll take a while), upload the eurotrash_flash firmware again.
 
       -  now prepare some files. these should be 16 bit 44.1kHz mono **with no header**, filenames should be 8.3 (ie max 8 characters + the filetype) and end in .RAW. easiest to use say audacity and export to RAW. (file > export > format: other uncompressed files. options: RAW (header-less), Encoding: Signed 16 bit PCM).
 
