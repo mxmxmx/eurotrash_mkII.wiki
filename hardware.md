@@ -31,6 +31,8 @@
 
 - **power**: LM1117-5 goes into teensy VIN and supplies both the ADP150 (3v3_A) and LM1117-3 (3v3_D) regulators; the latter supplies the OLED and microSD (the onboard 3v3 regulator might have been used, but it's rated only for 100ma, which seemed a little non-conservative; peak-current draw with SD can be + 100ma, They say); the ADP150 supplies the codec (AVDD). the two diodes provide for basic / reverse polarity protection.
 
+- **switches + encoders**: directly wired to the respective GPIO; the internal pull-ups are used.
+
   
 
 
