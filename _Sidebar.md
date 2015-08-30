@@ -6,6 +6,8 @@
 
 [firmware](https://github.com/mxmxmx/eurotrash_mkII/wiki/firmware)
 
+[calibration](https://github.com/mxmxmx/eurotrash_mkII/wiki/calibrate)
+
 [wav files + SPI flash](https://github.com/mxmxmx/eurotrash_mkII/wiki/files)
 
 [hacking](https://github.com/mxmxmx/eurotrash_mkII/wiki/hacking)
