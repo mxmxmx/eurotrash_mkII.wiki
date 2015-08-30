@@ -13,7 +13,7 @@
 
 - 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. so we need to change a few things:
 
-     - From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash/archive/master.zip) and unzip it, say onto your desktop (or check out with git). go to the ~./soft/libraries folder. there's several folders in there, 'Audio' and a few others (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)).
+     - From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or check out with git). go to the ~./soft/libraries folder. there's several folders in there, 'Audio' and a few others (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)).
 
       - move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder.
 
