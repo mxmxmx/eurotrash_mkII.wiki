@@ -11,13 +11,13 @@
 
 - 1) If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as **teensyduino** 1.2x (http://www.pjrc.com/teensy/td_download.html). Make sure you install the latest version as well as the Audio library (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). in that case, download the zip (bottom right of the page), unzip it, and rename the folder: it should be called 'Audio' (rather than 'Audio-master'). next, move the folder into the/your arduino/libraries folder or use the library manager. (see [here](http://arduino.cc/en/Guide/Libraries) for further instructions)
 
-- 2) From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or check out with git). this contains the sketch and a bunch of other libraries that are needed: **u8glib**, **RotaryPlus**, and **i2c_t3** (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)); move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder; and **u8glib**. 
+- 2) From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or check out with git). this contains the sketch and a bunch of other libraries that are needed: **u8glib**, **RotaryPlus**, **SerialFlash" and **i2c_t3** (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)); move them into your Arduino/libraries folder, as above (see step 1).
 
-- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change a few things**:
+- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change/replace a few tiny things**:
 
      - go to the ~.eurotrash_mkII/soft/libraries folder. there's several folders in there, here we need the stuff in 'Audio':
 
-     - there's two files in ~/Audio called `play_sd_wav.cpp` and `play_sd_wav.h`. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move / replace `play_serial_raw.h` and `play_serial_raw.cpp`.
+     - there's two files in ~/Audio called `play_sd_wav.cpp` and `play_sd_wav.h`. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); ditto for `play_serial_raw.h` and `play_serial_raw.cpp`.
 
      - close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
 
