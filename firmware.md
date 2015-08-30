@@ -15,7 +15,7 @@
 
      - From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or check out with git). go to the ~./soft/libraries folder. there's several folders in there, 'Audio' and a few others (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)).
 
-      - move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder.
+      - move **RotaryPlus** into your Arduino/libraries folder, as above (see step 1); also move **SerialFlash** into the libraries folder; and **u8glib**.
 
       - next, enter the ~./eurotrash_mkII/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move play_serial_raw.h and play_serial_raw.cpp into ~/Audio.
 
