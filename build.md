@@ -15,9 +15,14 @@
 
           ![](https://farm1.staticflickr.com/613/20972494466_5d49f655c5_b.jpg)
      
-     - the bourns encoders aren't very tall; don't try to push them into the holes (which are too small), but align them with the jacks, as it was done here:
+     - the bourns encoders aren't very tall; don't try to push it into the holes (which are too small), but align it with the jacks, as it was done here:
 
           ![](https://camo.githubusercontent.com/55f441820e812da5e84b26b2fc648da89c16c5e5/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373438312f31353834303037393839305f643762663739613339665f622e6a7067)
+
+
+     - this is how things should look: 
+
+          ![](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
 
 
 
