@@ -23,7 +23,7 @@
 
 ## details:
 
-- **CV inputs**: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the values have to be inverted.
+- **CV inputs**: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the incoming ADC samples thus have to be inverted.
 
 - **digital inputs**: wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via the internal pull up resistors; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. at the software end of things, these inputs can be/are treated as interrupts; they are normally high, and low if/when the transistor saturates. any signal > 3V-12V should do:
 
