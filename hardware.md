@@ -33,7 +33,7 @@
 
 - **switches + encoders**: directly wired to the respective GPIO; the internal pull-ups are used.
 
-- **OLED**: an i2c OLED was used to relax demands made on the SPI port (which will be fairly busy with SD & SPI flash) and simplify the design (mk1 used an atmega328 as co-processor, which is convenient to have, but put off people and made things needlessly complex; perhaps). at any rate, the two 4k7 pull-ups are for SDA and SCL; on the software side, driving the OLED requires/uses two libraries: `i2c_t3` and `u8glib`; i2c is run at 3000kHz (requires: F_CPU = 120MHz), which gives usable results.
+- **OLED**: an i2c OLED was used to relax demands made on the SPI port (which will be fairly busy with SD & SPI flash) and simplify the design (mk1 used an atmega328 as co-processor, which is convenient to have, but put off people and made things needlessly complex; perhaps). at any rate, the two 4k7 pull-ups are for SDA and SCL; on the software side, driving the OLED requires/uses two libraries: `i2c_t3` and `u8glib`; i2c is run at 3000kHz (requires: F_CPU = 120MHz; it's 2400kHz @ 96MHz), which gives usable results.
 
 
 
