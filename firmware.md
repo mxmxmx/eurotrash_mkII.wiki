@@ -17,7 +17,7 @@
 
      - go to the ~.eurotrash_mkII/soft/libraries folder. there's several folders in there, here we need the stuff in 'Audio'.
 
-      - next, enter the ~./eurotrash_mkII/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move play_serial_raw.h and play_serial_raw.cpp into ~/Audio.
+      - next, enter the ~./eurotrash_mkII/soft/libraries/Audio folder. there's two files called play_sd_wav.cpp and play_sd_wav.h. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move or replace play_serial_raw.h and play_serial_raw.cpp ~/Audio.
 
        - close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
 
