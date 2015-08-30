@@ -15,11 +15,11 @@
 
 - 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change a few things**:
 
-     - go to the ~.eurotrash_mkII/soft/libraries folder. there's several folders in there, here we need the stuff in 'Audio'.
+     - go to the ~.eurotrash_mkII/soft/libraries folder. there's several folders in there, here we need the stuff in 'Audio':
 
-      - next, enter the ~./eurotrash_mkII/soft/libraries/Audio folder. there's two files called `play_sd_wav.cpp` and `play_sd_wav.h`. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move or replace `play_serial_raw.h` and `play_serial_raw.cpp`.
+     - there's two files in ~/Audio called `play_sd_wav.cpp` and `play_sd_wav.h`. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); also move / replace `play_serial_raw.h` and `play_serial_raw.cpp`.
 
-       - close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
+     - close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
 
 ![](https://farm6.staticflickr.com/5714/20376662584_a83921f4ec_k.jpg)
 
