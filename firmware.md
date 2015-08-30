@@ -30,4 +30,4 @@
 
 --------------------------
 
-(†) i haven't tried this myself lately; if the stand-alone app doesn't work, install the arduino IDE and teensyduino; this will also install a working loader application. simply open the IDE, choose `Board: Teensy 3.1`, and press compile, which will open the loader app. in the app, go to `File > open HEX File`. open eurotrash_mkII.cpp.hex and upload.
+(†) i haven't tried this myself lately; if the stand-alone app doesn't work, install the arduino IDE and teensyduino; this will also install a working loader application. simply open the IDE, choose `Board: Teensy 3.1`, and press compile, which will open the loader app. in the app, go to `File > open HEX File`. open eurotrash_mkII.hex and upload.
