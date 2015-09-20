@@ -21,6 +21,8 @@
 
      - for the OLED, make sure to use a **LOW-PROFILE** socket, you'll have difficulties fitting it under a/the panel otherwise. you might have to snip off a few mm off the OLED pins, too; ie to make things fit. depending how tall your electrolytics are (and/or how nicely you soldered them); it might make sense to tape them off / insulate them from the OLED; there'll only a few mm clearance in between the OLED and the caps underneath. **ALSO: make sure to snip off the pins on the top of the OLED, so they won't touch the panel, ie if using an aluminium panel. you don't want them to touch the panel.**
 
+![](https://c2.staticflickr.com/6/5640/21384782529_36005df325_c.jpg)
+
      - this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.)
 
           ![](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
