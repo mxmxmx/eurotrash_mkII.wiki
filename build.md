@@ -5,9 +5,15 @@
 - **ignore the LM4040-2v5**, it's not needed in this application. if used, note some of the other values around the MCP6004 have to be changed as well, as the ADC range will then be 2v5 (rather than 3v3).
 
 
-- here's the silkscreen (proper pics to follow): 
+- here's the silkscreen for orientation: 
 
 ![](https://farm1.staticflickr.com/754/20810556950_68a79eb2b1_o.png)
+
+
+- typically, you'd do the ICs etc first:
+
+![](https://c2.staticflickr.com/6/5665/21384553899_67e346575d_k.jpg)
+
 
 - **jacks, encoders, OLED**: 
 
@@ -24,6 +30,5 @@
      - this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.)
 
           ![](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
-
 
 
