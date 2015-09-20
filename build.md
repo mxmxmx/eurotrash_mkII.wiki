@@ -14,7 +14,6 @@
 
 ![](https://c2.staticflickr.com/6/5665/21384553899_67e346575d_k.jpg)
 
-
 - **jacks, encoders, OLED**: 
 
      - the jacks share the ground pin: 
