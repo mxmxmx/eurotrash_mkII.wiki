@@ -12,7 +12,7 @@
 
 - typically, you'd do the ICs etc first:
 
-![](https://c2.staticflickr.com/6/5665/21384553899_67e346575d_k.jpg)
+![](https://c2.staticflickr.com/6/5665/21384553899_a3bcce8d80_h.jpg)
 
 - **jacks, encoders, OLED**: 
 
