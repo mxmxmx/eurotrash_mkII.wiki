@@ -9,6 +9,12 @@
 
 ![](https://farm1.staticflickr.com/754/20810556950_68a79eb2b1_o.png)
 
+
+- typically, you'd do the ICs etc first:
+
+![](https://c2.staticflickr.com/6/5665/21384553899_0715feffdb_b.jpg)
+
+
 - **jacks, encoders, OLED**: 
 
      - the jacks share the ground pin: 
