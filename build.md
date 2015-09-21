@@ -49,7 +49,7 @@
 
 
 
-     - this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.)
+- this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.)
 
           ![](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
 
