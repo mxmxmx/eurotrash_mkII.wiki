@@ -45,12 +45,12 @@
 
 - finally. prepare the teensy: **you have to cut one trace (Vusb)** AND **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is really largely superfluous. this is the trace:
 
-          ![xx](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
+![xx](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
 
 
 - this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.)
 
-          ![xxx](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
+![xxx](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
 
 
