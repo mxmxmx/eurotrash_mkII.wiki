@@ -6,7 +6,7 @@
 
 **and here’s the basics, anyway.**
 
-- as noted, pin usage is identical to the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, owing to the different codec used (pcm5102a). (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz. in theory (for other purposes than wav playing), higher sample rates can be achieved by modifying the i2s [code](https://github.com/PaulStoffregen/Audio/blob/master/output_i2s.cpp#L200). chances are, that'll require further modifications downstream (the API is coded around 44.1kHz),
+- as noted, pin usage is identical to the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, owing to the different codec used (pcm5102a). (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz. in theory (for other purposes than wav playing), higher sample rates can be achieved by modifying the i2s [code](https://github.com/PaulStoffregen/Audio/blob/master/output_i2s.cpp#L198-L221). chances are, that'll require further modifications downstream (the API is coded around 44.1kHz),
 
 - being a module, this thing also has the following :
 
