@@ -6,7 +6,7 @@
 
 **and here’s the basics, anyway.**
 
-- as noted, pinout is identical with the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, owing to the different codec used (pcm5102a). (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz.
+- as noted, pin usage is identical to the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, owing to the different codec used (pcm5102a). (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz.
 
 - being a module, this thing also has the following :
 
