@@ -25,6 +25,8 @@
 
 - **CV inputs**: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the incoming ADC samples thus have to be inverted. the 100R series resistor is for stability. (note audio is processed in blocks of 128 samples (= 2.9ms @ 44.1k), so typically there's no point sampling the ADC crazy fast).
 
+![](https://c2.staticflickr.com/6/5654/21572140729_68f540400e_c.jpg)
+
 - **digital inputs**: wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via the internal pull up resistors; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. at the software end of things, these inputs can be/are treated as interrupts; they are normally high, and low if/when the transistor saturates. any signal > 3V-12V should do:
 
 - **audio out**: a simple RC filter (as per PCM5102a datasheet), followed by an output amp (standard non-inverting) and a 1k series output resistor. I’ve tried with both TL072s and fancier audio op amps, i’d say the difference is mainly psychological, though i tend to go for the latter (and YMMV in any case). either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x gain (V_out = V_in * (1 + R_fb/R_gr)) will get you into 10VPP territory. as per BOM, R_fb = 33k, R_gr = 22k, which is plenty; the outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
