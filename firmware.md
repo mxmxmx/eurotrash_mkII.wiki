@@ -17,9 +17,11 @@
 
 - 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change/replace a few tiny things**:
 
-     - go to the ~.eurotrash_mkII/soft/libraries folder. there's several folders in there, here we need the stuff in 'Audio':
+     - go to the ~/eurotrash_mkII/soft/libraries folder. there's several folders in there, here we need the stuff in 'Audio':
 
-     - there's two files in ~/Audio called `play_sd_wav.cpp` and `play_sd_wav.h`. you have to copy them into your **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); ditto for `play_serial_raw.h` and `play_serial_raw.cpp`.
+     - there's two files in ~/Audio called `play_sd_wav.cpp` and `play_sd_wav.h`. you have to copy them into your (actual) **Audio library folder**, that is: replace the two existing play_sd_wav files in that folder (wherever it lives / you put it); ditto for `play_serial_raw.h` and `play_serial_raw.cpp`.
+
+     - since we're using the (faster) i2c_t3 library, also locate control_sgtl5000.cpp in your ~/Audio folder and replace `#include "Wire.h"` with `#include "i2c_t3.h"` (= #L28) (we don't actually need control_sgtl5000, but since it's included by default, chances are it'll throw an error).
 
      - close and restart the Arduino app. from within the app, open the eurotrash_mk2.ino sketch located in ~./eurotrash_mkII/soft/eurotrash_mk2. things should look somewhat like so:
 
