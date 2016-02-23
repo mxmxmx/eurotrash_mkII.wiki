@@ -23,7 +23,7 @@
 
 ## details:
 
-- **CV inputs**: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the incoming ADC samples thus have to be inverted. the 100R series resistor is for stability. (note audio is processed in blocks of 128 samples (= 2.9ms @ 44.1k), so typically there's no point sampling the ADC crazy fast).
+- **CV inputs**: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the incoming ADC samples thus have to be inverted. the 100R series resistor is for stability. (note audio is processed in blocks of 128 samples (= 2.9ms @ 44.1k), so typically there's no point sampling the ADC crazy fast). (it also means the caps in feedback path could be larger, like 10n. it's not particularly critical though, and 1n is what i had plenty of ..)
 
 ![](https://c2.staticflickr.com/6/5654/21572140729_68f540400e_c.jpg)
 
