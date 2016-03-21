@@ -16,7 +16,7 @@
 
 - followed by the passives:
 
-![](https://c1.staticflickr.com/1/775/21563741656_93ddc254bd_z.jpg)
+![](https://c1.staticflickr.com/1/775/21563741656_6f7d17ea95_k.jpg)
 
 - .. and the backside components (ignore the 1x3 socket for the teensy (AREF, A10, A11), it's not needed):
 
