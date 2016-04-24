@@ -2,13 +2,15 @@
 
 ![](https://farm1.staticflickr.com/336/19015538081_241f9122d0_b.jpg)
 
-## First: a disclaimer: I drew the the pcb by hand (which is to say, in pcb view), so i don’t have a proper schematic. (Sorry, i know it’s helpful having one). it's simple though. 
+### First: a disclaimer: I drew the the pcb by hand (which is to say, in pcb view), so i don’t have a proper schematic. (Sorry, i know it’s helpful having one). it's simple though. 
 
-**and here’s the basics, anyway.**
+=====================
 
-- as noted, pin usage is identical to the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, owing to the different codec used (pcm5102a). (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz. in theory (for other purposes than wav playing), higher sample rates can be achieved by modifying the i2s [code](https://github.com/PaulStoffregen/Audio/blob/master/output_i2s.cpp#L295). chances are, that'll require further modifications downstream (the API is coded around 44.1kHz); also see 9.3.5.3 in the [pcm5102a data sheet](http://www.ti.com/lit/ds/symlink/pcm5102a-q1.pdf) (Clock Slave Mode with BCK PLL to Generate Internal Clocks (3-Wire PCM))
+###and here’s the basics, anyway:
 
-- being a module, this thing also has the following :
+- as noted, pin usage is identical to the pjrc ["audio adapter"](https://www.pjrc.com/store/teensy3_audio.html); except pin 15 (VOL), which isn't used here; pins 18, 19 (i2c) aren't needed, **owing to the different codec used (pcm5102a)**. (to be be precise, those pins *are* used, but for the (i2c) display). MCLK (11) isn't used either, as pcm5102a has its own PLL. the audio API defaults to 44.1kHz. in theory (for other purposes than wav playing), higher sample rates can be achieved by modifying the i2s [code](https://github.com/PaulStoffregen/Audio/blob/master/output_i2s.cpp#L295). chances are, that'll require further modifications downstream (the API is coded around 44.1kHz); also see 9.3.5.3 in the [pcm5102a data sheet](http://www.ti.com/lit/ds/symlink/pcm5102a-q1.pdf) (Clock Slave Mode with BCK PLL to Generate Internal Clocks (3-Wire PCM))
+
+- being a **module**, this thing also has the following :
 
 ```
 - 4x CV in    < >   pins A1,A2,A3,A6
@@ -19,9 +21,7 @@
 - OLED SH1106 < >   pins 18,19  
 ```
 
----------------------------------------------------
-
-## details:
+# details:
 
 ###**CV inputs**: 
 
@@ -43,7 +43,7 @@
 - LM1117-5 goes into teensy VIN and supplies both the ADP150 (3v3_A) and LM1117-3 (3v3_D) regulators; the latter supplies the OLED and microSD (the onboard 3v3 regulator might have been used, but it's rated only for 100ma (that's re teensy 3.1), which seemed a little non-conservative; peak-current draw with SD can be + 100ma, They say); the ADP150 supplies the codec (AVDD). the two SM5817 diodes provide for basic / reverse polarity protection.
 
 ###**switches + encoders**: 
-- directly wired to the respective GPIO; the internal pull-ups are used.
+- directly wired to the respective GPIO; the **internal** pull-ups are used (must be used).
 
 ###**OLED**: 
 - an i2c OLED was used to relax demands made on the SPI port (which will be fairly busy with SD & SPI flash) as well as to simplify the design (mk1 used an atmega328 as co-processor, which is convenient to have, but put off people and made things needlessly complex; perhaps). at any rate, the two 4k7 pull-ups are for SDA and SCL; on the software side, driving the OLED requires/uses two libraries: `i2c_t3` and `u8glib`; i2c is run at 3000kHz (requires: F_CPU = 120MHz; it's 2400kHz @ 96MHz), which gives usable results.
