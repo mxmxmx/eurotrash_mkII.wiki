@@ -23,23 +23,30 @@
 
 ## details:
 
-- **CV inputs**: standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the incoming ADC samples thus have to be inverted. the 100R series resistor is for stability. (note audio is processed in blocks of 128 samples (= 2.9ms @ 44.1k), so typically there's no point sampling the ADC crazy fast). (it also means the caps in feedback path could be larger, like 10n. it's not particularly critical though, and 1n is what i had plenty of ..)
+###**CV inputs**: 
 
-![](https://c2.staticflickr.com/6/5654/21572140729_68f540400e_c.jpg)
+- standard inverting op amp configuration / 100k input impedance / 0.33x gain; this is the MCP6004, running off the 3v3_A rail. the LM4040-10 provides for negative offset via 200k (`-> 1.65V`); in the code, the incoming ADC samples thus have to be inverted. the 100R series resistor is for stability. (note audio is processed in blocks of 128 samples (= 2.9ms @ 44.1k), so typically there's no point sampling the ADC crazy fast). (it also means the caps in feedback path could be larger, like 10n. it's not particularly critical though, and 1n is what i had plenty of ..)
 
-- **digital inputs**: wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via the internal pull up resistors; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. at the software end of things, these inputs can be/are treated as interrupts; they are normally high, and low if/when the transistor saturates. any signal > 3V-12V should do:
+  ![](https://c2.staticflickr.com/6/5654/21572140729_68f540400e_c.jpg)
 
-![](https://c1.staticflickr.com/1/571/21572081960_d2b2292b45_z.jpg)
+###**digital inputs**: 
+- wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via the internal pull up resistors; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. at the software end of things, these inputs can be/are treated as interrupts; they are normally high, and low if/when the transistor saturates. any signal > 3V-12V should do:
 
-- **audio out**: a simple RC filter (as per PCM5102a datasheet), followed by an output amp (standard non-inverting) and a 1k series output resistor. I’ve tried with both TL072s and fancier audio op amps, i’d say the difference is mainly psychological, though i tend to go for the latter (and YMMV in any case). either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x gain (V_out = V_in * (1 + R_fb/R_gr)) will get you into 10VPP territory. as per BOM, R_fb = 33k, R_gr = 22k, which is plenty; the outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
+  ![](https://c1.staticflickr.com/1/571/21572081960_d2b2292b45_z.jpg)
 
-![](https://c1.staticflickr.com/1/674/21747683242_0bb2d70488_c.jpg)
+###**audio out**: 
+- a simple RC filter (as per PCM5102a datasheet), followed by an output amp (standard non-inverting) and a 1k series output resistor. I’ve tried with both TL072s and fancier audio op amps, i’d say the difference is mainly psychological, though i tend to go for the latter (and YMMV in any case). either way, the DAC output is 2.1 V_rms (~6VPP); so 1.7x gain (V_out = V_in * (1 + R_fb/R_gr)) will get you into 10VPP territory. as per BOM, R_fb = 33k, R_gr = 22k, which is plenty; the outputs are DC coupled. (conveniently, the DAC puts out a ground-centred signal).
 
-- **power**: LM1117-5 goes into teensy VIN and supplies both the ADP150 (3v3_A) and LM1117-3 (3v3_D) regulators; the latter supplies the OLED and microSD (the onboard 3v3 regulator might have been used, but it's rated only for 100ma (that's re teensy 3.1), which seemed a little non-conservative; peak-current draw with SD can be + 100ma, They say); the ADP150 supplies the codec (AVDD). the two SM5817 diodes provide for basic / reverse polarity protection.
+  ![](https://c1.staticflickr.com/1/674/21747683242_0bb2d70488_c.jpg)
 
-- **switches + encoders**: directly wired to the respective GPIO; the internal pull-ups are used.
+###**power**: 
+- LM1117-5 goes into teensy VIN and supplies both the ADP150 (3v3_A) and LM1117-3 (3v3_D) regulators; the latter supplies the OLED and microSD (the onboard 3v3 regulator might have been used, but it's rated only for 100ma (that's re teensy 3.1), which seemed a little non-conservative; peak-current draw with SD can be + 100ma, They say); the ADP150 supplies the codec (AVDD). the two SM5817 diodes provide for basic / reverse polarity protection.
 
-- **OLED**: an i2c OLED was used to relax demands made on the SPI port (which will be fairly busy with SD & SPI flash) as well as to simplify the design (mk1 used an atmega328 as co-processor, which is convenient to have, but put off people and made things needlessly complex; perhaps). at any rate, the two 4k7 pull-ups are for SDA and SCL; on the software side, driving the OLED requires/uses two libraries: `i2c_t3` and `u8glib`; i2c is run at 3000kHz (requires: F_CPU = 120MHz; it's 2400kHz @ 96MHz), which gives usable results.
+###**switches + encoders**: 
+- directly wired to the respective GPIO; the internal pull-ups are used.
+
+###**OLED**: 
+- an i2c OLED was used to relax demands made on the SPI port (which will be fairly busy with SD & SPI flash) as well as to simplify the design (mk1 used an atmega328 as co-processor, which is convenient to have, but put off people and made things needlessly complex; perhaps). at any rate, the two 4k7 pull-ups are for SDA and SCL; on the software side, driving the OLED requires/uses two libraries: `i2c_t3` and `u8glib`; i2c is run at 3000kHz (requires: F_CPU = 120MHz; it's 2400kHz @ 96MHz), which gives usable results.
 
 
 
