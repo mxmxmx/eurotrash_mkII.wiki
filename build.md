@@ -7,7 +7,7 @@
 
 - here's the silkscreen for orientation: 
 
-![](https://c1.staticflickr.com/1/754/20810556950_906cdaa5ae_k.jpg)
+![](https://c1.staticflickr.com/1/754/20810556950_f5e5ec8f04_b.jpg)
 
 
 - typically, you'd do the ICs etc first:
