@@ -7,7 +7,7 @@
 
 - here's the silkscreen for orientation: 
 
-      <img src="https://c1.staticflickr.com/1/754/20810556950_f5e5ec8f04_b.jpg" width="75%">.
+      <img src="https://c1.staticflickr.com/1/754/20810556950_e6668029cb_o.png" width="75%">.
 
 - typically, you'd do the ICs etc first:
 
