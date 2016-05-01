@@ -11,7 +11,7 @@
 
 ## compile it:
 
-- 1) If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as **teensyduino** 1.2x. Make sure you install the latest version as well as the Audio library (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). clone it, or download the zip (bottom right of the page) and use the "library manager". (`Sketch` > `Include Library` > `Add .ZIP Library`)
+- 1) If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as **teensyduino** 1.2x. Make sure you install the latest version as well as the **pjrc Audio library** (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). clone it, or download the zip (bottom right of the page) and use the "library manager". (`Sketch` > `Include Library` > `Add .ZIP Library`)
 
 - 2) From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or clone the repository). this contains the sketch and a few libraries: **u8glib**, **RotaryPlus**, **SerialFlash** and **i2c_t3** (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)); move those libraries into your `~/Arduino/libraries` folder, as above (see step 1).
 
