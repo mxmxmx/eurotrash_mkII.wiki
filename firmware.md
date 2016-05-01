@@ -26,7 +26,10 @@
 ![](https://farm6.staticflickr.com/5714/20376662584_a83921f4ec_k.jpg)
 
 
-- 4) You should now be able to compile + upload the eurotrash firmware. again,  **make sure you have selected `Teensy 3.2/3.1` in the `Tools>Boards` tab**. also select `CPU Speed: 96Mhz optimized (overclocked)` (in `Tools>CPU Speed`); or better yet CPU Speed: `120Mhz optimized (overclocked)`; to do so, you have to first find and edit the file called boards.txt ; uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg /Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt ; that'll be different on other OSs)
+- 4) You should now be able to compile + upload the eurotrash firmware. 
+   - again,  **make sure you have selected `Teensy 3.2/3.1` in the `Tools>Boards` tab**. 
+   - also select `CPU Speed: 96Mhz optimized (overclocked)` (in `Tools>CPU Speed`); or better yet CPU Speed: `120Mhz optimized (overclocked)`. 
+   - to do so, you have to first find and edit the file called boards.txt ; uncomment the line that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on osx, boards.txt can be found in your Arduino.app folder: eg `/Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.tx`t ; that'll be different on other OSs)
 
 - 5) upload
 
