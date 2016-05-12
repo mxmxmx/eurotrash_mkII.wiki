@@ -42,7 +42,7 @@
 | MMBT3904 | 2x | SOT-23 | mouser # 512-MMBT3904 | - |
 | SM5817 | 2x | SOD-123FL | mouser # 833-SM5817PL-TP | reverse voltage protection |
 | **TL072** | 1x | SOIC-8 | - | or use sth fancier (‡)| 
-| MCP6004 | 1x | SOIC-14 | - | mouser # 579-MCP6004T-I/SL |
+| MCP6004 | 1x | SOIC-14 | mouser # 579-MCP6004T-I/SL  | - |
 | PCM5102a | 1x | TSSOP | mouser # 595-PCM5102APWR | - |
 | SPI flash | 1x | SOIC-8 (wide) | **winbond W25Q128FV** | (‡‡)  | 
 
