@@ -58,9 +58,9 @@
 | what | # | package | part | note |
 | --- | ---: | --- | --- | --- |
 | teensy3.1 or 3.2 | 1x | 2x14, 2.54mm | [oshpark](http://store.oshpark.com/products/teensy-3-1) | **don't forget to cut the usb/power trace** | 
-| connectors, sockets | 2x | 2x14, 2.54mm | - | single row precision ("machined" / "round") |
+| connectors, sockets | 2x | 2x14, 2.54mm | for teensy 3.x | use **precision / "machined" pins** |
 | 2x5 connector | 1x | 2.54mm |  - | eurorack power connector |
-| micro SD card socket | 1x | - | (# 502774-0891, mouser # 538-502774-0891) | molex | 
+| micro SD card socket | 1x | molex 502774-0891 | mouser # 538-502774-0891 | -  | 
 | jacks | 8x | - | [PJ301M-12](https://www.thonk.co.uk/shop/3-5mm-jacks/) | thonkiconn (or kobiconn) | 
 | encoder | 1x | 9mm | PEC11R | **w/ switch** (†) | 
 | knob (to match) | 1x | - | - | ideally, with no indication line. Cliff K88, for instance, are fairly nice/suitable |
