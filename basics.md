@@ -8,13 +8,18 @@
  
 - As far as usage of the pjrc audio API is concerned, **the only differences pertain to the (somewhat better) codec being used: PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
-- the board features both microSD and a/the 16MB SPI flash (soic), both of which are supported by the firmware. streaming from flash is lower latency (~ 4ms total), but then there's only 16MB available. streaming from SD is approx. double that figure, worst case. (latency depends on a number of factors, the audio block size (128 samples, 44.1k), addressing etc., the SD streaming objects have been modified to minimize latency; it's probably good enough for many purposes):
+- the board features both, **micro SD** and a/the 16MB **SPI flash* (soic-8), both of which are supported by the firmware / available as different banks. streaming from flash generally provides lower latency (~ 4ms total), but then there's only 16MB available. streaming from SD is approx. double that figure, worst case. (latency depends on a number of factors, the audio block size (128 samples, 44.1k), addressing etc., the SD streaming objects have been modified to minimize latency; it's probably good enough for many purposes):
 
 
 ![](https://farm6.staticflickr.com/5663/20676043082_d84cd93ed4_b.jpg)
 
+- screenshot of latency (SPI flash, 1ms grid).
 
-- screenshot of latency (SPI flash, 1ms grid) (note the firmware fades in the files: `const uint16_t FADE_IN  = 1;`, which can be disabled)
+![](https://c2.staticflickr.com/8/7237/26890762342_1ea3a3aa53_b.jpg)
+
+- screenshot of latency (SD card, 5ms grid): best case scenario (= sample start point unmodulated).
+
+- (note the firmware fades in the files: `const uint16_t FADE_IN  = 1;`, which can be disabled)
 
 ------------------------------------------------------------
 
