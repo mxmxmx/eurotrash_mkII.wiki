@@ -4,7 +4,7 @@
 
 ------------------------------------------------------------ 
 
-- as far as usage of the PJRC audio API is concerned, **the only differences** pertain to the (somewhat better) **codec** being used: [PCM5102a](http://www.ti.com/lit/ds/symlink/pcm5102a-q1.pdf) not SGTL5000. the PCM5102a codec doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
+- as far as the PJRC audio API is concerned, the only differences pertain to the (somewhat better) **codec** being used: [PCM5102a](http://www.ti.com/lit/ds/symlink/pcm5102a-q1.pdf) not SGTL5000. the **PCM5102a** codec doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
 - unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, as noted, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive user code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. a better OLED driver / non-blocking code (DMA) hopefully will emerge, eventually.
 
