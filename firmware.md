@@ -1,7 +1,6 @@
 # firmware 
 
-
-- the following steps assume you have cut the Vusb trace on the teensy board - **unless, that is, you have one of the first run black proto boards**.
+- the steps below assume you have cut the Vusb trace on the teensy board.
 
 - you'll need: a micro usb cable.
 
