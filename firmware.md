@@ -15,7 +15,9 @@
 
 - 2) From the eurotrash_mk2 github, download the [zip](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip) and unzip it, say onto your desktop (or clone the repository). this contains the sketch and a few libraries: **u8glib**, **RotaryPlus**, **SerialFlash** and **i2c_t3** (ie these [libraries.](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/)); move those libraries into your `~/Arduino/libraries` folder, as above (see step 1).
 
-- 3) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change/replace a few tiny things**:
+- 3) prepare to **overclock**: find and edit the file called `boards.txt`; **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on OSX, `boards.txt` can be found in your Arduino.app folder: eg `/Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt`; that path will be different on other OSs)
+
+- 4) in real life, we can’t use the official pjrc audio API (yet) unfortunately, because it doesn’t support everything we need. **so we need to change/replace a few tiny things**:
 
      - to do so, go to the `~/eurotrash_mkII/soft/libraries/Audio` folder. 
 
@@ -26,12 +28,11 @@
 ![](https://farm6.staticflickr.com/5714/20376662584_a83921f4ec_k.jpg)
 
 
-- 4) You should now be able to compile + upload the eurotrash firmware. 
+- 5) You should now be able to compile + upload the eurotrash firmware. 
    - again,  **make sure you have selected `Teensy 3.2/3.1` in the `Tools>Boards` tab**. 
-   - also select `CPU Speed: 96Mhz optimized (overclocked)` (in `Tools>CPU Speed`); or better yet CPU Speed: `120Mhz optimized (overclocked)`. 
-   - to do so, you have to first find and edit the file called `boards.txt`; **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on OSX, `boards.txt` can be found in your Arduino.app folder: eg `/Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt`; that path will be different on other OSs)
-
-- 5) upload
+   - also make sure to select `CPU Speed: 120Mhz optimized (overclocked)` (in `Tools>CPU Speed`).
+  
+- 6) compile + upload
 
 --------------------------
 
