@@ -1,12 +1,12 @@
 # basics
 
-- eurotrash mk2 is (still) a fairly simple incarnation of the pjrc ‘audio adapter’ (https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). the **default firmware** is a two channel / **dual mono .wav player**, streaming regular .wav files (16 bit mono, 44.1kHz), with CV over start and end-of-file positions. it's fairly identical to eurotrash mk1 in functionality and hardware, but simpler+cheaper to build, which was the main reason for redoing it.
+- eurotrash mk2 is (still) a fairly simple incarnation of the PJRC [‘audio adapter’](https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). the provided firmware is a two channel **.wav player**, streaming regular .wav files (**16 bit mono, 44.1kHz**), with CV over start and end-of-file positions. it's fairly identical to eurotrash mk1 in functionality and hardware, but simpler+cheaper to build, which was the main reason for redoing it.
 
-------------------------------------------------------------
+------------------------------------------------------------ 
+
+- as far as usage of the pjrc audio API is concerned, **the only differences** pertain to the (somewhat better) **codec** being used: [PCM5102a](http://www.ti.com/lit/ds/symlink/pcm5102a-q1.pdf) not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
 - unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, as noted, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive user code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. a better OLED driver / non-blocking code (DMA) hopefully will emerge, eventually.
- 
-- As far as usage of the pjrc audio API is concerned, **the only differences** pertain to the (somewhat better) codec being used: **PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
 - the board features both, **micro SD** and a/the 16MB **SPI flash** (soic-8), both of which are supported by the firmware / available as different banks. streaming from flash generally provides lower latency (~ 4ms total), but then there's only 16MB available. streaming from SD is approx. double that figure, worst case. (latency depends on a number of factors, the audio block size (128 samples, 44.1k), addressing etc., the SD streaming class has been modified to **minimize latency**; it's probably good enough for many purposes).
 
