@@ -1,6 +1,6 @@
 # basics
 
-- eurotrash mk2 is (still) a fairly simple incarnation of the PJRC [‘audio adapter’](https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the pjrc audio API (https://github.com/PaulStoffregen/Audio). the provided firmware is a two channel **.wav player**, streaming regular .wav files (**16 bit mono, 44.1kHz**), with CV over start and end-of-file positions. it's fairly identical to eurotrash mk1 in functionality and hardware, but simpler+cheaper to build, which was the main reason for redoing it.
+- eurotrash mk2 is (still) a fairly simple incarnation of the PJRC [‘audio adapter’](https://www.pjrc.com/store/teensy3_audio.html) as a eurorack module, fully compatible with the PJRC [audio API](https://github.com/PaulStoffregen/Audio). the provided firmware is a two channel **.wav player**, streaming regular .wav files (**16 bit mono, 44.1kHz**), with CV over start and end-of-file positions. it's fairly identical to eurotrash mk1 in functionality and hardware, but simpler+cheaper to build, which was the main reason for redoing it.
 
 ------------------------------------------------------------ 
 
