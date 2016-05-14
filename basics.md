@@ -4,24 +4,25 @@
 
 ------------------------------------------------------------
 
-- unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, as noted, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive user code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. non-blocking i2c / DMA stuff doesn't seem to improve things, at least not with u8glib (and my modest skills).
+- unlike eurotrash mk1, which had an additional mcu as co-processor of sorts, here the OLED is driven by the teensy 3.x. the OLED display being used is the common/cheap i2c SH1106 variety, with u8glib as the code base. the main advantage being, as noted, it's simpler to build now. on the downside, i2c is slow, even when maxed out pretty much, so prone to interfere with time-sensitive user code. the good news is, u8glib with i2c is very resilient, so there's workarounds to that (ie it's possible break up the OLED refresh routines) which minimize any interference. still, it's a trade off. audio per se isn't affected, as this runs with much higher priority. a better OLED driver / non-blocking code (DMA) hopefully will emerge, eventually.
  
-- As far as usage of the pjrc audio API is concerned, **the only differences pertain to the (somewhat better) codec being used: PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
+- As far as usage of the pjrc audio API is concerned, **the only differences** pertain to the (somewhat better) codec being used: **PCM5102a** not SGTL5000. the PCM5102a doesn’t need to be initialised, so, when writing code, you can safely ignore any (i2c) code relating to the SGTL5000 part; otherwise, pin usage is identical (with the exception of the onboard pot, A15, which isn't featured here).
 
-- the board features both, **micro SD** and a/the 16MB **SPI flash* (soic-8), both of which are supported by the firmware / available as different banks. streaming from flash generally provides lower latency (~ 4ms total), but then there's only 16MB available. streaming from SD is approx. double that figure, worst case. (latency depends on a number of factors, the audio block size (128 samples, 44.1k), addressing etc., the SD streaming objects have been modified to minimize latency; it's probably good enough for many purposes):
+- the board features both, **micro SD** and a/the 16MB **SPI flash* (soic-8), both of which are supported by the firmware / available as different banks. streaming from flash generally provides lower latency (~ 4ms total), but then there's only 16MB available. streaming from SD is approx. double that figure, worst case. (latency depends on a number of factors, the audio block size (128 samples, 44.1k), addressing etc., the SD streaming objects have been modified to minimize latency; it's probably good enough for many purposes)
 
+- screenshot of latency (SPI flash, 1ms grid):
 
-![](https://farm6.staticflickr.com/5663/20676043082_d84cd93ed4_b.jpg)
+  ![](https://farm6.staticflickr.com/5663/20676043082_d84cd93ed4_b.jpg)
 
-- screenshot of latency (SPI flash, 1ms grid).
+- screenshot of latency (SD card, 5ms grid): best case scenario (= sample start point unmodulated):
 
-![](https://c2.staticflickr.com/8/7237/26890762342_1ea3a3aa53_b.jpg)
-
-- screenshot of latency (SD card, 5ms grid): best case scenario (= sample start point unmodulated).
+  ![](https://c2.staticflickr.com/8/7237/26890762342_1ea3a3aa53_b.jpg)
 
 - (note the firmware fades in the files: `const uint16_t FADE_IN  = 1;`, which can be disabled)
 
 ------------------------------------------------------------
+
+###hardware:
 
 - The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic ([more here](https://github.com/mxmxmx/eurotrash_mkII/wiki/hardware)). 
 
@@ -37,5 +38,5 @@
  
 ------------------------------------------------------------
 
-- (†) eventually, in terms of the pjrc audio API, either A2 and/or A3 (ADC1) might alternatively be used as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however; nor does it work in stereo (yet). 
+- (†) in terms of the pjrc audio API, either A2 and/or A3 (ADC1) might alternatively be used as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however; nor does it work in stereo (yet). 
  
