@@ -39,7 +39,7 @@
    - again,  **make sure you have selected `Teensy 3.2/3.1` in the `Tools>Boards` tab**. 
    - also make sure to select `CPU Speed: 120Mhz optimized (overclocked)` (in `Tools>CPU Speed`).
   
-###6)
+###6) calibration.
 
 - before actually trying to use it, **don't** forget to [calibrate](https://github.com/mxmxmx/eurotrash_mkII/wiki/calibrate) the module!
 
