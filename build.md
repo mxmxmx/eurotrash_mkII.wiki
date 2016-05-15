@@ -48,8 +48,7 @@
 
 - you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron.
 
-- this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.)
+- this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.):
 
 ![xxx](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
-
 
