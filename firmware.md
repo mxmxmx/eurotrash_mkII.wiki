@@ -1,5 +1,7 @@
 # firmware 
 
+![](https://c2.staticflickr.com/8/7744/26987298396_830ccafeab_h.jpg)
+
 - the steps below assume you have cut the Vusb trace on the teensy board.
 
 - you'll need: a micro usb cable.
