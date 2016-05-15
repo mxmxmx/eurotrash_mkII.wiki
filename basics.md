@@ -36,7 +36,8 @@
 	
     - tact switches: 		        pins 21, 13
  
-  [](https://c2.staticflickr.com/8/7744/26987298396_830ccafeab_h.jpg)
+ 
+![](https://c2.staticflickr.com/8/7744/26987298396_830ccafeab_h.jpg)
 
 ------------------------------------------------------------
 
