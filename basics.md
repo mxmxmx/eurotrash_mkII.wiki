@@ -36,6 +36,8 @@
 	
     - tact switches: 		        pins 21, 13
  
+  [](https://c2.staticflickr.com/8/7744/26987298396_830ccafeab_h.jpg)
+
 ------------------------------------------------------------
 
 - (†) in terms of the pjrc audio API, either A2 and/or A3 (ADC1) might alternatively be used as a not-so-hifi DC coupled-audio input; the signal is centred at ~1.65 V. currently the AudioInputAnalog object doesn't work for ADC1 (yet), however; nor does it work in stereo (yet). 
