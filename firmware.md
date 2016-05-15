@@ -4,7 +4,7 @@
 
 - you'll need: a micro usb cable.
 
-- to get the firmware onto teensy, you can either use the [teensy loader application](https://www.pjrc.com/teensy/loader.html) + precompiled hex file ([from here](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip)) (in ~/eurotrash_mkII/soft/) (*), or ....
+- to get the firmware onto teensy, you can **either** use the [teensy loader application](https://www.pjrc.com/teensy/loader.html) + precompiled **hex** file ([from here](https://github.com/mxmxmx/eurotrash_mkII/archive/master.zip)) (in ~/eurotrash_mkII/soft/) (*), **or** ....
 
 # compile it (yourself):
 
