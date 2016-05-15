@@ -26,3 +26,5 @@
 
 (default firmware layout)
 
+![](https://c2.staticflickr.com/8/7744/26987298396_830ccafeab_h.jpg)
+
