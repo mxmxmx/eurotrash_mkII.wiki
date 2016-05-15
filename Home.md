@@ -22,7 +22,7 @@
 [`--> wav files`](https://github.com/mxmxmx/eurotrash_mkII/wiki/files)
 
 
-![My image](https://c2.staticflickr.com/8/7145/26895938142_720f5ab9bd_c.jpg)
+![My image](https://c2.staticflickr.com/8/7145/26895938142_2d17e96661_h.jpg)
 
 (default firmware layout)
 
