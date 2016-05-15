@@ -41,7 +41,7 @@
   
 ###6)
 
-- before actually trying to use it, **don't** forget to [calibrate](https://github.com/mxmxmx/eurotrash_mkII/wiki/calibrate)!
+- before actually trying to use it, **don't** forget to [calibrate](https://github.com/mxmxmx/eurotrash_mkII/wiki/calibrate) the module!
 
 --------------------------
 
