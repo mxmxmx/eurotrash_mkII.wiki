@@ -12,15 +12,15 @@
 
 - typically, you'd do the ICs etc first:
 
-![](https://c1.staticflickr.com/1/635/21578592622_353618e521_b.jpg)
+  ![](https://c1.staticflickr.com/1/635/21578592622_353618e521_b.jpg)
 
 - followed by the passives:
 
-![](https://c1.staticflickr.com/1/775/21563741656_6f7d17ea95_k.jpg)
+  ![](https://c1.staticflickr.com/1/775/21563741656_6f7d17ea95_k.jpg)
 
 - .. and the backside components (ignore the 1x3 socket for the teensy (AREF, A10, A11), it's not needed):
 
-![](https://c2.staticflickr.com/6/5786/21402135358_d2de9e4c0e_z.jpg)
+  ![](https://c2.staticflickr.com/6/5786/21402135358_d2de9e4c0e_z.jpg)
 
 ###jacks, encoders: 
 
