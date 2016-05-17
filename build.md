@@ -38,7 +38,7 @@
 
      - alternatively, if you do not intend to reuse the display, directly solder the display onto the board; depending on how tall your electrolytics are (and/or how nicely you soldered them), **it will make sense to tape them off**, ie insulate them from the OLED; there will only be a few millimeters clearance in between the OLED and the caps underneath.
 
-     - **ALSO: make sure to snip off the pins on the top of the OLED, so they won't touch the panel, ie if using an aluminium panel. you don't want them to touch the panel:** 
+     - **ALSO: make sure to snip off the OLED pins (and/or insulate them), so that they won't touch the panel**, ie if using an aluminium panel. **you don't want them to touch the panel:** 
 
           ![x](https://c2.staticflickr.com/6/5640/21384782529_36005df325_c.jpg)
 
