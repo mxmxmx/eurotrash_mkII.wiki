@@ -4,6 +4,7 @@
 
 - **ignore the LM4040-2v5**, it's not needed in this application. if used, note some of the other values around the MCP6004 have to be changed as well, as the ADC range will then be 2v5 (rather than 3v3).
 
+- pads labelled `fb` and `gnd`: see [here](https://github.com/mxmxmx/eurotrash_mkII/wiki/hardware#audio-out) for details.
 
 - here's the silkscreen for orientation: 
 
