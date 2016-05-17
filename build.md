@@ -32,24 +32,28 @@
 
           ![](https://camo.githubusercontent.com/55f441820e812da5e84b26b2fc648da89c16c5e5/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373438312f31353834303037393839305f643762663739613339665f622e6a7067)
 
-     - for the OLED, make sure to use a **LOW-PROFILE** socket, you'll have difficulties fitting it under a/the panel otherwise. you might have to snip off a few mm off the OLED pins, too; ie to make things fit:
+###OLED:
 
-          ![](https://c1.staticflickr.com/1/607/20948812294_23a511c447_b.jpg)
+- for the OLED, make sure to use a **LOW-PROFILE** socket, you'll have difficulties fitting it under a/the panel otherwise. you might have to snip off a few mm off the OLED pins, too; ie to make things fit:
 
-     - alternatively, if you do not intend to reuse the display, directly solder the display onto the board; depending on how tall your electrolytics are (and/or how nicely you soldered them), **it will make sense to tape them off**, ie insulate them from the OLED; there will only be a few millimeters clearance in between the OLED and the caps underneath.
+  ![](https://c1.staticflickr.com/1/607/20948812294_23a511c447_b.jpg)
 
-     - **ALSO: make sure to snip off the OLED pins (and/or insulate them), so that they won't touch the panel**, ie if using an aluminium panel. **you don't want them to touch the panel:** 
+- alternatively, if you do not intend to reuse the display, directly solder the display onto the board; depending on how tall your electrolytics are (and/or how nicely you soldered them), **it will make sense to tape them off**, ie insulate them from the OLED; there will only be a few millimeters clearance in between the OLED and the caps underneath.
 
-          ![x](https://c2.staticflickr.com/6/5640/21384782529_36005df325_c.jpg)
+- **ALSO: make sure to snip off the OLED pins (and/or insulate them), so that they won't touch the panel**, ie if using an aluminium panel. **you don't want them to touch the panel:** 
 
+  ![x](https://c2.staticflickr.com/6/5640/21384782529_36005df325_c.jpg)
+
+
+###teensy:
 
 - finally. prepare the teensy: **you have to cut one trace (Vusb)** AND **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is really largely superfluous. this is the trace:
 
-          ![xx](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
+ ![xx](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
 - you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron.
 
 - this is how things should look, when done (minus the 4 oled pins, which should be snipped off, as noted.):
 
-          ![xxx](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
+ ![xxx](https://farm1.staticflickr.com/323/20034807340_c180ecfdca_b.jpg)
 
