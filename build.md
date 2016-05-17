@@ -22,15 +22,14 @@
 
 ![](https://c2.staticflickr.com/6/5786/21402135358_d2de9e4c0e_z.jpg)
 
-- **jacks, encoders, OLED**: 
+###jacks, encoders: 
 
-     - the jacks share the ground pin: 
+- the jacks share the ground pin: 
 
-          ![](https://farm1.staticflickr.com/613/20972494466_5d49f655c5_b.jpg)
-     
-     - the bourns encoders aren't very tall; don't try to push it into the holes (which are too small), but align it with the jacks, as it was done here:
+  ![](https://farm1.staticflickr.com/613/20972494466_5d49f655c5_b.jpg)
 
-          ![](https://camo.githubusercontent.com/55f441820e812da5e84b26b2fc648da89c16c5e5/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373438312f31353834303037393839305f643762663739613339665f622e6a7067)
+- the bourns encoders aren't very tall; don't try to push it into the holes (which are too small), but align it with the jacks, as it was done here:
+  ![] (https://camo.githubusercontent.com/55f441820e812da5e84b26b2fc648da89c16c5e5/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373438312f31353834303037393839305f643762663739613339665f622e6a7067)
 
 ###OLED:
 
