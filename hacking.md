@@ -7,7 +7,7 @@
 
   ![](https://c2.staticflickr.com/8/7630/27093458286_99b2c05cb0_o.png)
 
-- NB: unlike the pjrc audio API, **opening** and **closing** the file is a separate operation from actually triggering the file to play ( = `wav[_numVoice]->seek(_startPos>>9)`): 
+- NB: unlike the pjrc audio API, **opening** (and parsing as well as **closing** the file is a separate operation from actually triggering the file to play ( = `wav[_numVoice]->seek(_startPos>>9)`). files are opened/closed only if/when a new/different file is selected (via the encoder/switch):
 
   `wav[_id]->open_and_parse(_file_name)`. that's to avoid the delay involved in accessing the uSD card and opening the file; adding CV over file selection,  while easy to do, thus comes with a penalty (increased latency).
 
