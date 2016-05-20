@@ -7,7 +7,7 @@
 
   ![](https://c2.staticflickr.com/8/7630/27093458286_99b2c05cb0_o.png)
 
-- channel L is hard-panned left (`mixL`), channel R hard-panned right (`mixR`). if you'd prefer **stereo** output, that'll require a different mixer set-up (see [here](https://github.com/mxmxmx/eurotrash_mkII/blob/master/soft/eurotrash_mk2/eurotrash_mk2.ino#L59-71)).
+- channel L is hard-panned left (`mixL`), channel R hard-panned right (`mixR`). if you'd prefer **stereo** output, that'll require a different mixing set-up (see [here](https://github.com/mxmxmx/eurotrash_mkII/blob/master/soft/eurotrash_mk2/eurotrash_mk2.ino#L59-71)).
 
 - NB: unlike the pjrc audio API, **opening and parsing** as well as **closing** the files are separate operations from actually triggering the files to play ( = `wav[_numVoice]->seek(_startPos>>9)`). files are opened/closed **only if/when** a new/different file is selected (via the encoder/switch):
 
