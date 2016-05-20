@@ -7,7 +7,8 @@
 
   ![](https://c2.staticflickr.com/8/7630/27093458286_99b2c05cb0_o.png)
 
-- NB: opening and closing the file is done separately from `seek` (= play file): `wav[_id]->open_and_parse(_file_name)`, that's to avoid the delay when opening the file; adding CV over file selection, while easy to do, adds a penalty therefore (increased latency).
+- NB: opening and closing the file is done separately from `seek` (= play file): 
+`wav[_id]->open_and_parse(_file_name)`. that's to avoid the delay when opening the file; adding CV over file selection, while easy to do, adds a penalty therefore (increased latency).
 
 ## notes: 
 
