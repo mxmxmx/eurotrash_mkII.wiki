@@ -4,6 +4,8 @@
 
 - NB: some parts of the [API](https://github.com/PaulStoffregen/Audio) have been more or less drastically customized to improve the performance (= reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat differently from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below.
 
+- NB #2: because of the OLED (to drive it somewhat efficiently), the audio API has to include `i2c_t3.h`, not `Wire.h`
+
 ## basic operation (of the eurotrash mk2 firmware).
 
 - each channel (L, R) is an instance of the struct `audioChannel`:
@@ -33,8 +35,3 @@
 - a new 'pre-fetch' buffer (512 bytes = 1 SD sector = 2 sample blocks) is acquired every time and only if the file start-position **changes**. the purpose of keeping the pre-fetch buffer also is to **minimize the trigger-to-audio latency**; conversely, modulating the start-position increases the latency. (theoretically, by 2.9ms = 1 sample block)
 
 - channel L is hard-panned left (`mixL`), channel R hard-panned right (`mixR`). if you'd prefer **stereo** output, that'll require a different mixing set-up (see [here](https://github.com/mxmxmx/eurotrash_mkII/blob/master/soft/eurotrash_mk2/eurotrash_mk2.ino#L59-71)).
-
-
-## notes: 
-
-- because of the OLED (to drive it somewhat efficiently), the audio API has to include `i2c_t3.h`, not `Wire.h`
