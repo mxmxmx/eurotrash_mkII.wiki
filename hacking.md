@@ -18,7 +18,7 @@
 
   ![](https://c2.staticflickr.com/8/7630/27093458286_99b2c05cb0_o.png)
 
-- so, on each incoming clock, the .wav (or .raw) object is pointed to the current file-start position (`seek`); then we fade in the one instance, and, if the sample is still playing, fade out the other instance. most of this happens in `void _play(struct audioChannel* _channel)`.
+- so, on each incoming clock, the .wav (or .raw) object is pointed back to the current file-start position (`seek`); then we fade in the one instance, and, if the sample is still playing, fade out the other instance. most of this happens in `void _play(struct audioChannel* _channel)`.
 
 - NB: unlike the pjrc audio API, **opening and parsing** as well as **closing** the files are separate operations from actually triggering the files to play ( = `wav[_numVoice]->seek(_startPos>>9)`). files are opened/closed **only if/when** a new/different file is selected (via the encoder/switch):
 
