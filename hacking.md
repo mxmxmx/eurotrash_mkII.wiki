@@ -16,7 +16,7 @@
 
   `*wav[4] = {&wav1, &wav2, &wav3, &wav4};` 
 
-   and ditto for .raw (= the stuff that goes on the flash chip): 
+   and ditto for .raw (= the stuff that goes onto the flash chip): 
 
   `*raw[4] = {&raw1, &raw2, &raw3, &raw4};`
 
