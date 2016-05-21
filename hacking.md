@@ -2,7 +2,7 @@
 
 - because the module is fairly similar to the PJRC [audio adapter board](https://www.pjrc.com/store/teensy3_audio.html) most of these [examples](https://github.com/PaulStoffregen/Audio/tree/master/examples) can be easily adapted, for example (ie in terms of alternative firmwares / as starting points for such alternative firmwares).
 
-- NB: some parts of the API have been more or less drastically customized to improve the performance (= reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat differently from the official/off-the-shelf version.
+- NB: some parts of the [API](https://github.com/PaulStoffregen/Audio) have been more or less drastically customized to improve the performance (= reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat differently from the official/off-the-shelf version.
 
 ## basic operation (of the eurotrash mk2 firmware).
 
