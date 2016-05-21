@@ -20,11 +20,11 @@
 
 - so, on each incoming clock, the .wav (or .raw) object is pointed back to the current file-start position (`seek`); then we fade in the one instance, and, if the sample is still playing, fade out the other instance. most of this happens in `void _play(struct audioChannel* _channel)`.
 
-- NB: unlike the pjrc audio API, **opening and parsing** as well as **closing** the files are separate operations from actually triggering the files to play ( = `wav[_numVoice]->seek(_startPos>>9)`). files are opened/closed **only if/when** a new/different file is selected (via the encoder/switch):
+- NB: unlike the pjrc audio API, **opening and parsing** as well as **closing** the files are separate operations from actually triggering the files to play ( = `bool AudioPlaySdWav::seek(uint32_t pos)`). files are opened/closed **only if/when** a new/different file is selected (via the encoder/switch):
 
-  `wav[_id]->open_and_parse(_file_name)`. that's to avoid the delay involved in accessing the uSD card and opening the file; adding CV over file selection, while easy to do, thus comes with a **penalty** (= increased latency).
+  `bool AudioPlaySdWav::open_and_parse(const char *filename)`. that's to avoid the delay involved in accessing the uSD card and opening the file; adding CV over file selection, while easy to do, thus comes with a **penalty** (= increased latency).
 
-- a new 'pre-fetch' buffer (512 bytes = 1 SD sector = 2 sample blocks) is acquired everytime the file-start position changes. the purpose of keeping the pre-fetch buffer also is to **minimize the trigger-to-audio latency**; conversely, modulating the start-position increases the latency. (theoretically, by 2.9ms = 1 sample block)
+- a new 'pre-fetch' buffer (512 bytes = 1 SD sector = 2 sample blocks) is acquired every time and only if the file start-position **changes**. the purpose of keeping the pre-fetch buffer also is to **minimize the trigger-to-audio latency**; conversely, modulating the start-position increases the latency. (theoretically, by 2.9ms = 1 sample block)
 
 - channel L is hard-panned left (`mixL`), channel R hard-panned right (`mixR`). if you'd prefer **stereo** output, that'll require a different mixing set-up (see [here](https://github.com/mxmxmx/eurotrash_mkII/blob/master/soft/eurotrash_mk2/eurotrash_mk2.ino#L59-71)).
 
