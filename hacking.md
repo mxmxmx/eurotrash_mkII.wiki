@@ -1,8 +1,8 @@
 # ... hacking
 
-- NB: certain bits of the pjrc audio [API](https://github.com/PaulStoffregen/Audio) have been **customized** (mainly, to reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat **differently** from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below.
+-**NB #1**: certain bits of the pjrc audio [API](https://github.com/PaulStoffregen/Audio) have been **customized** (mainly, to reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat **differently** from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below.
 
-- NB #2: because of the OLED (to drive it somewhat efficiently), the API has to include `i2c_t3.h`, not `Wire.h`
+- **NB #2**: because of the OLED (to drive it somewhat efficiently), the API has to include `i2c_t3.h`, not `Wire.h`
 
 - because the module is fairly similar/identical to the PJRC [audio adapter board](https://www.pjrc.com/store/teensy3_audio.html) (in terms of pin usage) most of the teensy audio library [examples](https://github.com/PaulStoffregen/Audio/tree/master/examples) can be easily adapted ... (ie in terms of alternative firmwares / as starting points for such alternative firmwares). unlike the SGTL5000 part, the **pcm5102a** DAC has no inputs, so there's **no** audio inputs (via i2s), evidently.  
 
