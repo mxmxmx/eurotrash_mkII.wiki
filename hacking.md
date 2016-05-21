@@ -2,11 +2,15 @@
 
 ## basic operation.
 
-- each channel (L, R) is an instance of the struct `audioChannel`.
+- each channel (L, R) is an instance of the struct `audioChannel`:
+
+  `struct audioChannel *audioChannels[CHANNELS];`
 
 - each channel keeps **two** instances of the **.wav** respectively **.raw** file currently selected (file #: `uint16_t file_wav`, instance #: `uint16_t swap`). So that makes four files in total (for both channels):
 
-  `*wav[4] = {&wav1, &wav2, &wav3, &wav4};` and ditto for .raw: 
+  `*wav[4] = {&wav1, &wav2, &wav3, &wav4};` 
+
+   and ditto for .raw (= the stuff that goes on the flash chip): 
 
   `*raw[4] = {&raw1, &raw2, &raw3, &raw4};`
 
