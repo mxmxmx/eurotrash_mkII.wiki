@@ -4,7 +4,7 @@
 
 - NB: some parts of the [API](https://github.com/PaulStoffregen/Audio) have been more or less drastically customized to improve the performance (= reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat differently from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below.
 
-- NB #2: because of the OLED (to drive it somewhat efficiently), the audio API has to include `i2c_t3.h`, not `Wire.h`
+- NB #2: because of the OLED (to drive it somewhat efficiently), the API has to include `i2c_t3.h`, not `Wire.h`
 
 ## basic operation (of the eurotrash mk2 firmware).
 
