@@ -4,7 +4,10 @@
 
 - each channel (L, R) is an instance of the struct `audioChannel`.
 
-- each channel keeps **two** instances of the **.wav** respectively **.raw** file currently selected (file #: `uint16_t file_wav`, instance #: `uint16_t swap`). So that makes four files in total (for both channels): `*wav[4] = {&wav1, &wav2, &wav3, &wav4};` (ditto for .raw: `*raw[4] = {&raw1, &raw2, &raw3, &raw4};`).
+- each channel keeps **two** instances of the **.wav** respectively **.raw** file currently selected (file #: `uint16_t file_wav`, instance #: `uint16_t swap`). So that makes four files in total (for both channels):
+
+  `*wav[4] = {&wav1, &wav2, &wav3, &wav4};` and ditto for .raw: 
+  `*raw[4] = {&raw1, &raw2, &raw3, &raw4};`
 
 - the instances are streamed _alternatingly_, ping-pong style. that allows for some basic **cross-fading** thing:
 
