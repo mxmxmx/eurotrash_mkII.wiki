@@ -22,7 +22,9 @@
 
 - NB: unlike the pjrc audio API, **opening and parsing** as well as **closing** the files are separate operations from actually triggering the files to play ( = `bool AudioPlaySdWav::seek(uint32_t pos)`). files are opened/closed **only if/when** a new/different file is selected (via the encoder/switch):
 
-  `bool AudioPlaySdWav::open_and_parse(const char *filename)`. that's to avoid the delay involved in accessing the uSD card and opening the file; adding CV over file selection, while easy to do, thus comes with a **penalty** (= increased latency).
+  `bool AudioPlaySdWav::open_and_parse(const char *filename)`. 
+
+- that's to avoid the delay involved in accessing the uSD card and opening the file; adding CV over file selection, while easy to do, thus comes with a **penalty** (= increased latency).
 
 - a new 'pre-fetch' buffer (512 bytes = 1 SD sector = 2 sample blocks) is acquired every time and only if the file start-position **changes**. the purpose of keeping the pre-fetch buffer also is to **minimize the trigger-to-audio latency**; conversely, modulating the start-position increases the latency. (theoretically, by 2.9ms = 1 sample block)
 
