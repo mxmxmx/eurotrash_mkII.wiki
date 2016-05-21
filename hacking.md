@@ -1,6 +1,10 @@
 # ... hacking
 
-## basic operation.
+- because the module is fairly similar to the PJRC [audio adapter board](https://www.pjrc.com/store/teensy3_audio.html) most of [examples](https://github.com/PaulStoffregen/Audio/tree/master/examples) can be easily adapted (ie in terms of alternative firmwares / as starting points for such alternative firmwares).
+
+- NB: some parts of the API have been more or less drastically customized to improve the performance (= reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat differently from the official/off-the-shelf version.
+
+## basic operation (of the eurotrash mk2 firmware).
 
 - each channel (L, R) is an instance of the struct `audioChannel`:
 
