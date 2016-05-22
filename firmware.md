@@ -10,7 +10,7 @@
 
 ###1) IDE, libraries:
  
-- If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as **teensyduino** 1.2x. Make sure you install the latest version as well as the **pjrc Audio library** (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). clone it, or download the zip (bottom right of the page) and use the "library manager". (`Sketch` > `Include Library` > `Add .ZIP Library`)
+- If you don’t have it already, you need to install the [Arduino software (1.6.x)](http://arduino.cc/en/Main/Software) as well as the [teensyduino add-on (1.2x)](https://www.pjrc.com/teensy/td_download.html). Make sure you install the latest version as well as the **pjrc Audio library** (you’ll be prompted on install to choose from several available libraries). You can also get it from [github](https://github.com/PaulStoffregen/Audio) (recommended). clone it, or download the zip (bottom right of the page) and use the "library manager". (`Sketch` > `Include Library` > `Add .ZIP Library`)
 
 ###2) eurotrash code:
 
