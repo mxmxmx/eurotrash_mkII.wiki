@@ -6,11 +6,11 @@
 
 - format can be either Fat16 or Fat32. 
 
-- put some .wav files into its top level directory. the file limit is 128 files (can be changed in the firmware), everything else will be ignored.
-
 - presently, the file requirements/restrictions are: **16 bit, 44.1KHz stereo or mono**; if stereo, the left channel will be panned hard left; the right channel hard right. ie: use of mono files is preferred. file **names should comply to the 8.3 standard**, meaning they shouldn’t have names containing more than 8 characters (excluding the '.wav' extension). for example `test1234.wav`, `1.wav` or `abc.wav` are ok, `file12345.wav` and `prettylongfilename.wav` are not. typically, you'd also want to normalize your files as there's no volume control (could be added to the firmware very easily though, if one needed it). 
 
-- put the SD card into the socket. Power up the board. when powering up, eurotrash searches through the SD root directory for valid .wav files. if everything went ok, you should see the first file name appear on the display (in the order they were put onto the SD card).  
+- put some suitable .wav files into the SD top level directory (root). the file limit is 128 files (can be changed in the firmware), everything else will be ignored.
+
+- put the SD card into the socket. power up the board. when powering up, eurotrash searches through the SD root directory for valid .wav files. if everything went ok, you should see the first file name appear on the display (in the order they were put onto the SD card).  
 
 ## SPI flash
 
