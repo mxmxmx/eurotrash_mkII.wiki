@@ -1,6 +1,10 @@
 # ... hacking
 
-- **NB #1**: certain bits of the pjrc audio [API](https://github.com/PaulStoffregen/Audio) have been **customized** (mainly, to reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat **differently** from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below.
+- **NB #1**: certain bits of the pjrc audio [API](https://github.com/PaulStoffregen/Audio) have been **modified/customized** (mainly, to reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat **differently** from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below. in particular, rather than simply `bool play(const char *filename)` the modded `play_sd_wav` files use:
+
+   - `bool open_and_parse(const char *filename);`
+   - `bool seek(uint32_t pos);`
+   - `void close(void);`
 
 - **NB #2**: because of the OLED (to drive it somewhat efficiently), the API has to include `i2c_t3.h`, not `Wire.h`
 
