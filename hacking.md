@@ -1,6 +1,6 @@
 # ... hacking
 
-- **NB #1**: certain bits of the pjrc audio [API](https://github.com/PaulStoffregen/Audio) have been **modified/customized** (mainly, to reduce the latency when streaming from SD); in particular, the `AudioPlaySdWav` class will behave somewhat **differently** from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below. in particular, rather than simply do `play(const char *filename)` (which closes, opens, parses, and starts streaming a .wav file) the modded `play_sd_wav` class splits up that functionality:
+- **NB #1**: certain bits of the pjrc audio [API](https://github.com/PaulStoffregen/Audio) have been **modified/customized** (mainly, to reduce the latency when streaming from SD); notably the `AudioPlaySdWav` class will behave somewhat **differently** from the official/off-the-shelf version. for details, see [here](https://github.com/mxmxmx/eurotrash_mkII/tree/master/soft/libraries/Audio) and below. in particular, rather than simply do `play(const char *filename)` (which closes, opens, parses, and starts streaming a .wav file) the modded `play_sd_wav` class splits up that functionality:
 
    - `bool open_and_parse(const char *filename);`
    - `bool seek(uint32_t pos);`
