@@ -39,6 +39,6 @@
 
 - that's to avoid the delay involved in accessing the uSD card and opening the file; adding CV over file selection, while easy to do, thus comes with a **penalty** (= increased latency).
 
-- a new 'pre-fetch' buffer (512 bytes = 1 SD sector = 2 sample blocks) is acquired every time and only if the file start-position **changes**. the purpose of keeping the pre-fetch buffer also is to **minimize the trigger-to-audio latency**; conversely, modulating the start-position increases the latency. (theoretically, by 2.9ms = 1 sample block)
+- a new 'pre-fetch' buffer (512 bytes = 1 SD sector = 2 sample blocks) is acquired every time and only if the file start-position **changes**. the purpose of keeping the pre-fetch buffer also is to **minimize the trigger-to-audio latency**; conversely, modulating the start-position increases the latency, because the pre-fetch buffer needs to be updated every time the start-position changes. (theoretically, by 2.9ms = 1 sample block)
 
 - channel L is hard-panned left (`mixL`), channel R hard-panned right (`mixR`). if you'd prefer **stereo** output, that'll require a different mixing set-up (see [here](https://github.com/mxmxmx/eurotrash_mkII/blob/master/soft/eurotrash_mk2/eurotrash_mk2.ino#L59-71)).
