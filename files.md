@@ -19,17 +19,17 @@
 - to use it, we use two additional libraries: SerialFlash and 
 play_serial_raw. the firmware tries to use the flash by default; it if can't detect one, the second bank will be disabled.
 
+- if you haven't used the flash before, best **erase** it first. atm, you can do that by using EraseEverything.ino, which comes with SerialFlash: open the arduino IDE, go to examples>SerialFlash>**EraseEverything**.
+
+   - then compile and download the sketch (EraseEverything) to the board. open the serial monitor. you should see a few messages coming up telling you that the flash is being erased (if not, double-check your **CS pin** define, it should default to pin # 6). once done (that'll take a while), upload the eurotrash mk2 firmware again. this needs to be done just *once*, ie prior to use. 
+
 - **getting files onto the spi flash presently works like so** (remember it's only 16MB):  
+     
+      -  1) prepare the files. these should be 16 bit 44.1kHz mono **with no header**, filenames again should be 8.3 (ie max 8 characters + the filetype) and *end in .RAW*. easiest to use say audacity and export to RAW. (`file > export > format: other uncompressed files. options: RAW (header-less), Encoding: Signed 16 bit PCM`). or use, say, sox : `sox filename.wav  -r 44100 -c 1 -b 16  filename.raw`
 
-      - if you haven't used the flash before, best **erase** it first. atm, you can do that by using EraseEverything.ino, which comes with SerialFlash: open the arduino IDE, go to examples>SerialFlash>**EraseEverything**.
+      - 2) copy those RAW files onto the SD card next to the .wav files (ie into the top/root directory). slip the SD card back into the module.
 
-      - compile and download the sketch (EraseEverything) to the board; open the serial monitor. you should see a few messages coming up telling you that the flash is being erased (if not, double-check your **CS pin** define, it should default to pin # 6). once done (that'll take a while), upload the eurotrash mk2 firmware again. this needs to be done just *once*, ie prior to use. 
-
-      -  now prepare some files. these should be 16 bit 44.1kHz mono **with no header**, filenames again should be 8.3 (ie max 8 characters + the filetype) and *end in .RAW*. easiest to use say audacity and export to RAW. (`file > export > format: other uncompressed files. options: RAW (header-less), Encoding: Signed 16 bit PCM`). or use, say, sox : `sox filename.wav  -r 44100 -c 1 -b 16  filename.raw`
-
-      - copy those RAW files onto the SD card next to the .wav files (ie into the top/root directory). slip the SD card back into the module.
-
-      - final step: **push down the upper tact switch** when powering up the module. if all went well, the display should tell you `Flash ok`, followed by `Files ok`; it'll then start `Flashing`, with the file names displayed as it goes through the files; this will take a little while; once done it should report `A-ok` and return to the regular file select mode.
+      - 3) final step: **push down the upper tact switch** when powering up the module. if all went well, the display should tell you `Flash ok`, followed by `Files ok`; it'll then start `Flashing`, with the file names displayed as it goes through the files; this will take a little while; once done it should report `A-ok` and return to the regular file select mode.
 
 - in actual use, the module starts up using the SD/.wav bank by default; to enter the flash bank, simply long press the buttons (top: left channel; bottom : right channel). to return to SD, long-press again, etc.
 
