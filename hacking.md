@@ -8,7 +8,7 @@
 
 - **NB #2**: because of the OLED (to drive it somewhat efficiently), the API has to include `i2c_t3.h`, not `Wire.h`
 
-- because otherwise the module is fairly similar/identical to the PJRC [audio adapter board](https://www.pjrc.com/store/teensy3_audio.html) (in terms of pin usage) most of the teensy audio library [examples](https://github.com/PaulStoffregen/Audio/tree/master/examples) can be easily adapted ... (ie in terms of alternative firmwares / as starting points for such alternative firmwares). unlike the SGTL5000 part, the **pcm5102a** DAC has no inputs, so there's **no** audio inputs (via i2s), evidently.  
+- because the module is fairly similar/identical to the PJRC [audio adapter board](https://www.pjrc.com/store/teensy3_audio.html) otherwise (in terms of pin usage), **most** of the teensy audio library [examples](https://github.com/PaulStoffregen/Audio/tree/master/examples) can be easily adapted ... (ie in terms of alternative firmwares / as starting points for such alternative firmwares). unlike the SGTL5000 part, the **pcm5102a** DAC has no inputs, so there's **no** audio inputs (via i2s), evidently.  
 
 - extending the API with custom objects etc isn't difficult either; but using the API isn't a must, of course. [here](https://github.com/hughpyle/teensy-i2s) is a basic/alternative i2s library, for instance.
 
