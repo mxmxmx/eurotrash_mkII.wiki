@@ -1,6 +1,6 @@
 # hardware basics
 
-![](https://farm1.staticflickr.com/336/19015538081_241f9122d0_b.jpg)
+![](https://c2.staticflickr.com/8/7077/27130849086_f0a09296ac_o.png)
 
 ### First: a disclaimer: I drew the the pcb by hand (which is to say, in pcb view), so i don’t have a proper schematic. (Sorry, i know it’s helpful having one). it's simple though. 
 
