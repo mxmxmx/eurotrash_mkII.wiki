@@ -27,7 +27,8 @@
 
   `*raw[4] = {&raw1, &raw2, &raw3, &raw4};`
 
-- the instances are streamed _alternatingly_, ping-pong style. that allows for some basic **cross-fading** thing / smoother operation:
+- the instances are streamed _alternatingly_, ping-pong style. that allows for some basic **cross-fading** thing / smoother operation when re-triggering a file:
+
 
   ![](https://c2.staticflickr.com/8/7630/27093458286_99b2c05cb0_o.png)
 
