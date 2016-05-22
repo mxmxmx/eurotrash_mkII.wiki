@@ -14,18 +14,15 @@
 
 ## SPI flash
 
-- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV.
+- the module supports use of a 16 MB serial flash memory IC, specifically Winbond W25Q128FV. the firmware tries to use the flash by default; if it can't detect the chip being present on start-up, the second bank will be disabled.
 
-- to use it, we use two additional libraries: `SerialFlash` and 
-`play_serialflash_raw`. the firmware tries to use the flash by default; if it can't detect one, the second bank will be disabled.
+- if you haven't used the flash before, best to **erase** it first: 
 
-- if you haven't used the flash before, best **erase** it first. 
+    - you can do so by using EraseEverything.ino, which comes with the SerialFlash library: open the arduino IDE, go to examples>SerialFlash>**EraseEverything**; compile and download the sketch (EraseEverything) to the board. 
 
-    - you can do that by using EraseEverything.ino, which comes with the SerialFlash library: open the arduino IDE, go to examples>SerialFlash>**EraseEverything**, compile and download the sketch (EraseEverything) to the board. 
+    - now, open the serial monitor: you should see a few messages coming up telling you that the flash is being **erased** (if you're getting an error message, double-check your **CS pin** define, it should default to pin # 6). 
 
-    - now, open the serial monitor. you should see a few messages coming up telling you that the flash is being **erased** (if not, double-check your **CS pin** define, it should default to pin # 6). 
-
-    - once done (erasing will take a while), upload the eurotrash mk2 firmware again. this needs to be done just *once*, ie prior to use. 
+    - once done (erasing will take a while), upload the eurotrash mk2 firmware again. all this needs to be done just *once*, ie prior to first use. 
 
 - **getting files onto the spi flash presently works like so** (remember it's only 16MB):  
      
