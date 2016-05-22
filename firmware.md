@@ -18,7 +18,15 @@
 
 ###3) overclock:
 
-- prepare to **overclock**: find and edit the file called `boards.txt`; **uncomment the line** that says `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. (on OSX, `boards.txt` can be found in your Arduino.app folder: eg `/Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt`; that path will be different on other OSs)
+- prepare to **overclock**: find and edit the file called `boards.txt`; **uncomment the line** that says 
+
+  `teensy31.menu.speed.120opt=120 MHz optimized (overclock)`. 
+
+- on OSX, `boards.txt` can be found in your Arduino.app folder: 
+
+  `/Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt`.
+
+- (NB: that path will be different on other OSs, of course).
 
 ###4) PJRC audio API mods:
 
