@@ -11,6 +11,6 @@ ok? - push top button
  R - eof           513
 ```
 
-- the values should be approx. 512, unless seriously off (in which case something is wrong), press the top button to save them to eeprom.
+- the values should be approx. `512`. unless they're seriously off (in which case something is wrong), press the top button to save them to eeprom.
 
      
