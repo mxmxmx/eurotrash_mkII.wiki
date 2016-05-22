@@ -24,9 +24,9 @@
 
 - on OSX, `boards.txt` can be found in your Arduino.app folder: 
 
-  `/Applications/Arduino_XXXX.app/Contents/Java/hardware/teensy/avr/boards.txt`.
+  `/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt`.
 
-- (NB: that path will be different on other OSs, of course).
+- (NB: that path will be slightly different on other OSs, of course).
 
 ###4) PJRC audio API mods:
 
