@@ -2,7 +2,7 @@
 
 ## wav / SD
 
-- best to use a **class 10 card**. sandisk ultra works fine, for instance. not all class 10 cards are made equal -- if you get glitches, try with another card; sometimes older (non-class-10) cards give good results, too. (if you'd like, you can compare different cards (ie read/write speeds) with Examples > Audio > HardwareTesting > SdCardTest) 
+- best to use a **class 10 card**. sandisk ultra works fine, for instance. not all class 10 cards are made equal -- if you get glitches, try with another card; sometimes older (non-class-10) cards give good results, too. (if you'd like, you can compare different cards (ie read/write speeds) with `Examples > Audio > HardwareTesting > SdCardTest`) 
 
 - format can be either Fat16 or Fat32. 
 
