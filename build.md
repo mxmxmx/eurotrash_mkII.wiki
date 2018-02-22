@@ -22,7 +22,7 @@
 
   ![](https://c2.staticflickr.com/6/5786/21402135358_d2de9e4c0e_z.jpg)
 
-###jacks, encoders: 
+### jacks, encoders: 
 
 - the jacks share the ground pin: 
 
@@ -31,7 +31,7 @@
 - the bourns encoders aren't very tall; don't try to push it into the holes (which are too small), but align it with the jacks, as it was done here:
   ![] (https://camo.githubusercontent.com/55f441820e812da5e84b26b2fc648da89c16c5e5/68747470733a2f2f6661726d382e737461746963666c69636b722e636f6d2f373438312f31353834303037393839305f643762663739613339665f622e6a7067)
 
-###OLED:
+### OLED:
 
 - for the OLED, make sure to use a **LOW-PROFILE** socket, you'll have difficulties fitting it under a/the panel otherwise. you might have to snip off a few mm off the OLED pins, too; ie to make things fit:
 
