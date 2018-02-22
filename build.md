@@ -6,9 +6,9 @@
 
 - typically, you'd solder the ICs first, followed by resistors, caps, regulators etc; then the through hole parts. also **make sure** to look at the info **re: OLED** and **teensy** at the bottom of this page.
 
-- here's the silkscreen for orientation: 
+- here's the silkscreen for orientation:
 
-      <img src="https://c1.staticflickr.com/1/754/20810556950_e6668029cb_o.png" width="75%">.
+  <img src="https://c1.staticflickr.com/1/754/20810556950_e6668029cb_o.png" width="75%">.
 
 - typically, you'd do the ICs etc first:
 
