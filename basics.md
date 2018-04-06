@@ -22,7 +22,7 @@
 
 ------------------------------------------------------------
 
-###hardware:
+### hardware:
 
 - The remaining circuitry mainly consists in what’s required to turn this into a eurorack module; being a digital module, that’s all fairly boring and generic ([more here](https://github.com/mxmxmx/eurotrash_mkII/wiki/hardware)). 
 
